@@ -1,8 +1,8 @@
 {
   "username": "filan214",
   "source": "https://api.github.com/users/filan214/events/public",
-  "as_of": "2026-11-28",
-  "fetched_at": "2026-11-28T10:25:18Z",
+  "as_of": "2026-11-29",
+  "fetched_at": "2026-11-29T00:37:13Z",
   "scope": "Up to 10 latest available public PushEvents by this user; one exact head commit per push, all branches; profile and configured exclusions omitted",
   "pushes": [
     {
@@ -16,12 +16,42 @@
       "message_available": true
     },
     {
+      "repo": "filan214/f1-2026-procedural-film",
+      "sha": "33837061d4865443a25ff8f47b9b305eaf6bd2bd",
+      "message": "Expand Video Render Demo to full-width 3-act widescreen showcase",
+      "created_at": "2026-11-26T15:04:04Z",
+      "url": "https://github.com/filan214/f1-2026-procedural-film/commit/33837061d4865443a25ff8f47b9b305eaf6bd2bd",
+      "event_id": "28533698049",
+      "branch": "main",
+      "message_available": true
+    },
+    {
+      "repo": "filan214/Software-Engineer--Full-Stack--1-Day-Practical-Test",
+      "sha": "03160a76d6fec6c65aaf23f7f027c396b07c139f",
+      "message": "feat: add Idempotency-Key on orders and daily sales report card",
+      "created_at": "2026-11-26T15:02:36Z",
+      "url": "https://github.com/filan214/Software-Engineer--Full-Stack--1-Day-Practical-Test/commit/03160a76d6fec6c65aaf23f7f027c396b07c139f",
+      "event_id": "28516417318",
+      "branch": "main",
+      "message_available": true
+    },
+    {
       "repo": "filan214/procedural-21700-cell-loop",
       "sha": "33900ed13d2b7d7a3bbdb4b2e26ed8b7ede12b75",
       "message": "Add looping preview GIF and direct MP4 video links to README",
       "created_at": "2026-11-26T14:47:16Z",
       "url": "https://github.com/filan214/procedural-21700-cell-loop/commit/33900ed13d2b7d7a3bbdb4b2e26ed8b7ede12b75",
       "event_id": "28498076173",
+      "branch": "main",
+      "message_available": true
+    },
+    {
+      "repo": "filan214/oldtrafford",
+      "sha": "356c6cef31d8e990ba3801944817b83690e22e80",
+      "message": "ci: add GitHub Pages workflow and live demo link in README",
+      "created_at": "2026-11-26T14:30:05Z",
+      "url": "https://github.com/filan214/oldtrafford/commit/356c6cef31d8e990ba3801944817b83690e22e80",
+      "event_id": "28529649255",
       "branch": "main",
       "message_available": true
     },
@@ -73,36 +103,6 @@
       "url": "https://github.com/filan214/Jogja-House-Valuation/commit/ce9c4df3553f5d40c4706c02b010faa063d37e03",
       "event_id": "26823532161",
       "branch": "master",
-      "message_available": true
-    },
-    {
-      "repo": "filan214/ai_scout_football",
-      "sha": "4ee96238ca76f33cdd888bf1f3611780757826c9",
-      "message": "Add live league table and suggested ambition",
-      "created_at": "2026-11-10T15:15:12Z",
-      "url": "https://github.com/filan214/ai_scout_football/commit/4ee96238ca76f33cdd888bf1f3611780757826c9",
-      "event_id": "26824392601",
-      "branch": "main",
-      "message_available": true
-    },
-    {
-      "repo": "filan214/ai_scout_football",
-      "sha": "08068cc5831c568583033276b36f7bceccbc08e2",
-      "message": "Add weekly live squads, clubs and market values from FotMob",
-      "created_at": "2026-11-10T12:19:28Z",
-      "url": "https://github.com/filan214/ai_scout_football/commit/08068cc5831c568583033276b36f7bceccbc08e2",
-      "event_id": "26809943125",
-      "branch": "main",
-      "message_available": true
-    },
-    {
-      "repo": "filan214/ai_scout_football",
-      "sha": "d356e0604e5340712e3be127421603ce16d7bf9c",
-      "message": "Add weekly Transfermarkt snapshot freshness check",
-      "created_at": "2026-11-10T10:05:57Z",
-      "url": "https://github.com/filan214/ai_scout_football/commit/d356e0604e5340712e3be127421603ce16d7bf9c",
-      "event_id": "26815784874",
-      "branch": "main",
       "message_available": true
     }
   ]

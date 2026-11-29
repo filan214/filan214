@@ -118,7 +118,13 @@
 
 <tr><td>2026-11-26 15:08:31</td><td><a href="https://github.com/filan214/Software-Engineer--Full-Stack--1-Day-Practical-Test">filan214/Software-Engineer--Full-Stack--1-Day-Practical-Test</a><br>main</td><td><a href="https://github.com/filan214/Software-Engineer--Full-Stack--1-Day-Practical-Test/commit/09965e05a047b8bd056e587d82d25982a19bf0e1">09965e0</a> fix bonus</td></tr>
 
+<tr><td>2026-11-26 15:04:04</td><td><a href="https://github.com/filan214/f1-2026-procedural-film">filan214/f1-2026-procedural-film</a><br>main</td><td><a href="https://github.com/filan214/f1-2026-procedural-film/commit/33837061d4865443a25ff8f47b9b305eaf6bd2bd">3383706</a> Expand Video Render Demo to full-width 3-act widescreen showcase</td></tr>
+
+<tr><td>2026-11-26 15:02:36</td><td><a href="https://github.com/filan214/Software-Engineer--Full-Stack--1-Day-Practical-Test">filan214/Software-Engineer--Full-Stack--1-Day-Practical-Test</a><br>main</td><td><a href="https://github.com/filan214/Software-Engineer--Full-Stack--1-Day-Practical-Test/commit/03160a76d6fec6c65aaf23f7f027c396b07c139f">03160a7</a> feat: add Idempotency-Key on orders and daily sales report card</td></tr>
+
 <tr><td>2026-11-26 14:47:16</td><td><a href="https://github.com/filan214/procedural-21700-cell-loop">filan214/procedural-21700-cell-loop</a><br>main</td><td><a href="https://github.com/filan214/procedural-21700-cell-loop/commit/33900ed13d2b7d7a3bbdb4b2e26ed8b7ede12b75">33900ed</a> Add looping preview GIF and direct MP4 video links to README</td></tr>
+
+<tr><td>2026-11-26 14:30:05</td><td><a href="https://github.com/filan214/oldtrafford">filan214/oldtrafford</a><br>main</td><td><a href="https://github.com/filan214/oldtrafford/commit/356c6cef31d8e990ba3801944817b83690e22e80">356c6ce</a> ci: add GitHub Pages workflow and live demo link in README</td></tr>
 
 <tr><td>2026-11-26 13:33:35</td><td><a href="https://github.com/filan214/Software-Engineer--Full-Stack--1-Day-Practical-Test">filan214/Software-Engineer--Full-Stack--1-Day-Practical-Test</a><br>main</td><td><a href="https://github.com/filan214/Software-Engineer--Full-Stack--1-Day-Practical-Test/commit/549b831d053a263b457bac71b6dcf3a29c8a5eb7">549b831</a> docs: complete README with setup, API curl examples, and design decisions</td></tr>
 
@@ -130,17 +136,11 @@
 
 <tr><td>2026-11-10 15:24:55</td><td><a href="https://github.com/filan214/Jogja-House-Valuation">filan214/Jogja-House-Valuation</a><br>master</td><td><a href="https://github.com/filan214/Jogja-House-Valuation/commit/ce9c4df3553f5d40c4706c02b010faa063d37e03">ce9c4df</a> add readme</td></tr>
 
-<tr><td>2026-11-10 15:15:12</td><td><a href="https://github.com/filan214/ai_scout_football">filan214/ai_scout_football</a><br>main</td><td><a href="https://github.com/filan214/ai_scout_football/commit/4ee96238ca76f33cdd888bf1f3611780757826c9">4ee9623</a> Add live league table and suggested ambition</td></tr>
-
-<tr><td>2026-11-10 12:19:28</td><td><a href="https://github.com/filan214/ai_scout_football">filan214/ai_scout_football</a><br>main</td><td><a href="https://github.com/filan214/ai_scout_football/commit/08068cc5831c568583033276b36f7bceccbc08e2">08068cc</a> Add weekly live squads, clubs and market values from FotMob</td></tr>
-
-<tr><td>2026-11-10 10:05:57</td><td><a href="https://github.com/filan214/ai_scout_football">filan214/ai_scout_football</a><br>main</td><td><a href="https://github.com/filan214/ai_scout_football/commit/d356e0604e5340712e3be127421603ce16d7bf9c">d356e06</a> Add weekly Transfermarkt snapshot freshness check</td></tr>
-
 </table>
 
 <p>Public push events by filan214 across repositories and branches. GitHub exposes a limited event window and may delay events; fewer than ten results are shown when that is all it supplies. Profile automation and configured exclusions are omitted.</p>
 
-<p>Push feed synced: 28 Nov 2026 · 17:25 WIB · <a href="https://github.com/filan214/filan214/blob/main/data/commit-stream.json">Inspect source snapshot</a></p>
+<p>Push feed synced: 29 Nov 2026 · 07:37 WIB · <a href="https://github.com/filan214/filan214/blob/main/data/commit-stream.json">Inspect source snapshot</a></p>
 
 </details>
 
@@ -168,9 +168,9 @@
 
 <table width="860"><tr><th align="left">Snapshot</th><th align="left">What it measures</th></tr>
 
-<tr><td><a href="https://github.com/filan214/filan214/blob/main/data/builds.json">Projects &amp; activity</a></td><td>Public repository metadata, most recently pushed repositories, and 28-day default-branch commit history, all authors. Synced 28 Nov 2026 · 17:25 WIB.</td></tr>
+<tr><td><a href="https://github.com/filan214/filan214/blob/main/data/builds.json">Projects &amp; activity</a></td><td>Public repository metadata, most recently pushed repositories, and 28-day default-branch commit history, all authors. Synced 29 Nov 2026 · 07:37 WIB.</td></tr>
 
-<tr><td><a href="https://github.com/filan214/filan214/blob/main/data/commit-stream.json">Cross-repo pushes</a></td><td>Available public push events by filan214; one exact head commit per push. Synced 28 Nov 2026 · 17:25 WIB.</td></tr>
+<tr><td><a href="https://github.com/filan214/filan214/blob/main/data/commit-stream.json">Cross-repo pushes</a></td><td>Available public push events by filan214; one exact head commit per push. Synced 29 Nov 2026 · 07:37 WIB.</td></tr>
 
 <tr><td><a href="https://github.com/filan214/filan214/blob/main/data/highlights.json">Project spotlights</a></td><td>File inventories pinned to the displayed source commit, valuation and cross-sell results quoted from each project&#x27;s README at the same commit, 90-day commit history, latest public workflow observation, and a public finance landing-page check.</td></tr>
 
