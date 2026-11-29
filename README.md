@@ -10,11 +10,11 @@
 
 <h3 align="left">Recent repositories</h3>
 
-<p><a href="https://github.com/filan214/Software-Engineer--Full-Stack--1-Day-Practical-Test"><img src="./repo-card-1.svg" width="420" alt="Software-Engineer--Full-Stack--1-Day-Practical-Test"></a> <a href="https://github.com/filan214/f1-2026-procedural-film"><img src="./repo-card-2.svg" width="420" alt="f1-2026-procedural-film: MODE SWITCH — A 12.8s procedural 2026 Formula 1 technical short film built 100% in Python &amp; Blender 5.2 (4.08M procedural polygons, physics solver, Cycles OptiX, 16-bit HUD, synthesized stereo audio)."></a></p>
+<p><a href="https://github.com/filan214/dealership-crosssell-propensity"><img src="./repo-card-1.svg" width="420" alt="dealership-crosssell-propensity"></a> <a href="https://github.com/filan214/netflix-gap-analysis"><img src="./repo-card-2.svg" width="420" alt="netflix-gap-analysis"></a></p>
 
-<p><a href="https://github.com/filan214/procedural-21700-cell-loop"><img src="./repo-card-3.svg" width="420" alt="procedural-21700-cell-loop"></a> <a href="https://github.com/filan214/oldtrafford"><img src="./repo-card-4.svg" width="420" alt="oldtrafford"></a></p>
+<p><a href="https://github.com/filan214/Software-Engineer--Full-Stack--1-Day-Practical-Test"><img src="./repo-card-3.svg" width="420" alt="Software-Engineer--Full-Stack--1-Day-Practical-Test"></a> <a href="https://github.com/filan214/f1-2026-procedural-film"><img src="./repo-card-4.svg" width="420" alt="f1-2026-procedural-film: MODE SWITCH — A 12.8s procedural 2026 Formula 1 technical short film built 100% in Python &amp; Blender 5.2 (4.08M procedural polygons, physics solver, Cycles OptiX, 16-bit HUD, synthesized stereo audio)."></a></p>
 
-<p><a href="https://github.com/filan214/ai_scout_football"><img src="./repo-card-5.svg" width="420" alt="ai_scout_football"></a> <a href="https://github.com/filan214/netflix-gap-analysis"><img src="./repo-card-6.svg" width="420" alt="netflix-gap-analysis"></a></p>
+<p><a href="https://github.com/filan214/procedural-21700-cell-loop"><img src="./repo-card-5.svg" width="420" alt="procedural-21700-cell-loop"></a> <a href="https://github.com/filan214/oldtrafford"><img src="./repo-card-6.svg" width="420" alt="oldtrafford"></a></p>
 
 <p align="left"><a href="https://github.com/filan214?tab=repositories">See all repositories</a></p>
 
@@ -42,17 +42,17 @@
 
 <h3>filan214@github:~$ showcase --data-science · Customer Propensity &amp; Targeting</h3>
 
-<a href="https://public.tableau.com/app/profile/valentinus.gunawan/viz/DealershipCross-SellPropensityDashboard/Dashboard1"><img src="./crosssell-story.svg" width="860" alt="Who should sales call first? Problem, insight, model, and impact of the dealership cross-sell project, with figures quoted from its README"></a>
+<a href="https://public.tableau.com/app/profile/valentinus.gunawan/viz/DealershipCross-SellPropensityDashboard/Overview"><img src="./crosssell-story.svg" width="860" alt="Who should sales call first? Problem, insight, model, and impact of the dealership cross-sell project, with figures quoted from its README"></a>
 
 <details open><summary>See the call list in Tableau</summary>
 
 <br>
 
-<a href="https://public.tableau.com/app/profile/valentinus.gunawan/viz/DealershipCross-SellPropensityDashboard/Dashboard1"><img src="https://raw.githubusercontent.com/filan214/dealership-crosssell-propensity/358d87e60c8110bbbf5d0cd3f7a45ebd27a5482d/dashboard/screenshot.png" width="860" alt="Tableau dashboard: targeting simulator, gain curve, response rate by priority tier, segment heatmap, and ranked call list"></a>
+<a href="https://public.tableau.com/app/profile/valentinus.gunawan/viz/DealershipCross-SellPropensityDashboard/Overview"><img src="https://raw.githubusercontent.com/filan214/dealership-crosssell-propensity/e700c3f61300ad76249afa0c5bbd57ddae0c6785/dashboard/screenshot.png" width="860" alt="Tableau dashboard: targeting simulator, gain curve, response rate by priority tier, segment heatmap, and ranked call list"></a>
 
 </details>
 
-<p><a href="https://public.tableau.com/app/profile/valentinus.gunawan/viz/DealershipCross-SellPropensityDashboard/Dashboard1">↗ Open Tableau dashboard</a> &nbsp; · &nbsp; <a href="https://github.com/filan214/dealership-crosssell-propensity">↗ Explore project</a> &nbsp; · &nbsp; <a href="https://github.com/filan214/dealership-crosssell-propensity/blob/358d87e60c8110bbbf5d0cd3f7a45ebd27a5482d/notebooks/01_model.ipynb">↗ Inspect model notebook</a></p>
+<p><a href="https://public.tableau.com/app/profile/valentinus.gunawan/viz/DealershipCross-SellPropensityDashboard/Overview">↗ Open Tableau dashboard</a> &nbsp; · &nbsp; <a href="https://github.com/filan214/dealership-crosssell-propensity">↗ Explore project</a> &nbsp; · &nbsp; <a href="https://github.com/filan214/dealership-crosssell-propensity/blob/e700c3f61300ad76249afa0c5bbd57ddae0c6785/notebooks/01_model.ipynb">↗ Inspect model notebook</a></p>
 
 <p><sub>Public Kaggle data reframed as a dealership case, not client data</sub></p>
 
@@ -60,7 +60,7 @@
 
 <br>
 
-<a href="https://github.com/filan214/dealership-crosssell-propensity/commit/358d87e60c8110bbbf5d0cd3f7a45ebd27a5482d"><img src="./crosssell-spotlight.svg" width="860" alt="Dealership Cross-Sell Propensity: SQL, model, scoring and Tableau stages observed in source, model results quoted from the project README, and actual 90-day commit history"></a>
+<a href="https://github.com/filan214/dealership-crosssell-propensity/commit/e700c3f61300ad76249afa0c5bbd57ddae0c6785"><img src="./crosssell-spotlight.svg" width="860" alt="Dealership Cross-Sell Propensity: SQL, model, scoring and Tableau stages observed in source, model results quoted from the project README, and actual 90-day commit history"></a>
 
 </details>
 
@@ -92,13 +92,13 @@
 
 <table width="860"><tr><th width="27%" align="left">Repository</th><th width="15%" align="left">Code</th><th width="25%" align="left">Commits · 28d</th><th width="19%" align="left">Last push (UTC)</th><th width="14%" align="left">Explore</th></tr>
 
-<tr><td><a href="https://github.com/filan214/Software-Engineer--Full-Stack--1-Day-Practical-Test">Software-Engineer--Full-Stack--1-Day-Practical-Test</a></td><td>TypeScript</td><td><a href="https://github.com/filan214/Software-Engineer--Full-Stack--1-Day-Practical-Test/commits"><img src="./repo-activity-1.svg" width="180" alt="Software-Engineer--Full-Stack--1-Day-Practical-Test: daily default-branch commits over 28 days, all authors; line scaled to its own peak"></a></td><td>2026-11-26</td><td><a href="https://github.com/filan214/Software-Engineer--Full-Stack--1-Day-Practical-Test/commit/09965e05a047b8bd056e587d82d25982a19bf0e1">Commit</a></td></tr>
+<tr><td><a href="https://github.com/filan214/dealership-crosssell-propensity">dealership-crosssell-propensity</a></td><td>Jupyter Notebook</td><td><a href="https://github.com/filan214/dealership-crosssell-propensity/commits"><img src="./repo-activity-1.svg" width="180" alt="dealership-crosssell-propensity: daily default-branch commits over 28 days, all authors; line scaled to its own peak"></a></td><td>2026-11-29</td><td><a href="https://github.com/filan214/dealership-crosssell-propensity/commit/e700c3f61300ad76249afa0c5bbd57ddae0c6785">Commit</a></td></tr>
 
-<tr><td><a href="https://github.com/filan214/f1-2026-procedural-film">f1-2026-procedural-film</a></td><td>Python</td><td><a href="https://github.com/filan214/f1-2026-procedural-film/commits"><img src="./repo-activity-2.svg" width="180" alt="f1-2026-procedural-film: daily default-branch commits over 28 days, all authors; line scaled to its own peak"></a></td><td>2026-11-26</td><td><a href="https://github.com/filan214/f1-2026-procedural-film/commit/33837061d4865443a25ff8f47b9b305eaf6bd2bd">Commit</a></td></tr>
+<tr><td><a href="https://github.com/filan214/netflix-gap-analysis">netflix-gap-analysis</a></td><td>Python</td><td><a href="https://github.com/filan214/netflix-gap-analysis/commits"><img src="./repo-activity-2.svg" width="180" alt="netflix-gap-analysis: daily default-branch commits over 28 days, all authors; line scaled to its own peak"></a></td><td>2026-11-29</td><td><a href="https://github.com/filan214/netflix-gap-analysis/commit/94bde57015a8efbefdece81a31453ec9b132a333">Commit</a></td></tr>
 
-<tr><td><a href="https://github.com/filan214/procedural-21700-cell-loop">procedural-21700-cell-loop</a></td><td>Python</td><td><a href="https://github.com/filan214/procedural-21700-cell-loop/commits"><img src="./repo-activity-3.svg" width="180" alt="procedural-21700-cell-loop: daily default-branch commits over 28 days, all authors; line scaled to its own peak"></a></td><td>2026-11-26</td><td><a href="https://github.com/filan214/procedural-21700-cell-loop/commit/33900ed13d2b7d7a3bbdb4b2e26ed8b7ede12b75">Commit</a></td></tr>
+<tr><td><a href="https://github.com/filan214/Software-Engineer--Full-Stack--1-Day-Practical-Test">Software-Engineer--Full-Stack--1-Day-Practical-Test</a></td><td>TypeScript</td><td><a href="https://github.com/filan214/Software-Engineer--Full-Stack--1-Day-Practical-Test/commits"><img src="./repo-activity-3.svg" width="180" alt="Software-Engineer--Full-Stack--1-Day-Practical-Test: daily default-branch commits over 28 days, all authors; line scaled to its own peak"></a></td><td>2026-11-26</td><td><a href="https://github.com/filan214/Software-Engineer--Full-Stack--1-Day-Practical-Test/commit/09965e05a047b8bd056e587d82d25982a19bf0e1">Commit</a></td></tr>
 
-<tr><td><a href="https://github.com/filan214/oldtrafford">oldtrafford</a></td><td>Python</td><td><a href="https://github.com/filan214/oldtrafford/commits"><img src="./repo-activity-4.svg" width="180" alt="oldtrafford: daily default-branch commits over 28 days, all authors; line scaled to its own peak"></a></td><td>2026-11-26</td><td><a href="https://github.com/filan214/oldtrafford/commit/356c6cef31d8e990ba3801944817b83690e22e80">Commit</a></td></tr>
+<tr><td><a href="https://github.com/filan214/f1-2026-procedural-film">f1-2026-procedural-film</a></td><td>Python</td><td><a href="https://github.com/filan214/f1-2026-procedural-film/commits"><img src="./repo-activity-4.svg" width="180" alt="f1-2026-procedural-film: daily default-branch commits over 28 days, all authors; line scaled to its own peak"></a></td><td>2026-11-26</td><td><a href="https://github.com/filan214/f1-2026-procedural-film/commit/33837061d4865443a25ff8f47b9b305eaf6bd2bd">Commit</a></td></tr>
 
 </table>
 
@@ -140,7 +140,7 @@
 
 <p>Public push events by filan214 across repositories and branches. GitHub exposes a limited event window and may delay events; fewer than ten results are shown when that is all it supplies. Profile automation and configured exclusions are omitted.</p>
 
-<p>Push feed synced: 29 Nov 2026 · 15:45 WIB · <a href="https://github.com/filan214/filan214/blob/main/data/commit-stream.json">Inspect source snapshot</a></p>
+<p>Push feed synced: 30 Nov 2026 · 00:49 WIB · <a href="https://github.com/filan214/filan214/blob/main/data/commit-stream.json">Inspect source snapshot</a></p>
 
 </details>
 
@@ -168,9 +168,9 @@
 
 <table width="860"><tr><th align="left">Snapshot</th><th align="left">What it measures</th></tr>
 
-<tr><td><a href="https://github.com/filan214/filan214/blob/main/data/builds.json">Projects &amp; activity</a></td><td>Public repository metadata, most recently pushed repositories, and 28-day default-branch commit history, all authors. Synced 29 Nov 2026 · 15:45 WIB.</td></tr>
+<tr><td><a href="https://github.com/filan214/filan214/blob/main/data/builds.json">Projects &amp; activity</a></td><td>Public repository metadata, most recently pushed repositories, and 28-day default-branch commit history, all authors. Synced 30 Nov 2026 · 00:49 WIB.</td></tr>
 
-<tr><td><a href="https://github.com/filan214/filan214/blob/main/data/commit-stream.json">Cross-repo pushes</a></td><td>Available public push events by filan214; one exact head commit per push. Synced 29 Nov 2026 · 15:45 WIB.</td></tr>
+<tr><td><a href="https://github.com/filan214/filan214/blob/main/data/commit-stream.json">Cross-repo pushes</a></td><td>Available public push events by filan214; one exact head commit per push. Synced 30 Nov 2026 · 00:49 WIB.</td></tr>
 
 <tr><td><a href="https://github.com/filan214/filan214/blob/main/data/highlights.json">Project spotlights</a></td><td>File inventories pinned to the displayed source commit, valuation and cross-sell results quoted from each project&#x27;s README at the same commit, 90-day commit history, latest public workflow observation, and a public finance landing-page check.</td></tr>
 

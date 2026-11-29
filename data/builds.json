@@ -1,7 +1,7 @@
 {
   "username": "filan214",
-  "as_of": "2026-11-29",
-  "fetched_at": "2026-11-29T08:45:15Z",
+  "as_of": "2026-11-30",
+  "fetched_at": "2026-11-29T17:49:19Z",
   "source": "https://api.github.com/users/filan214/repos?type=owner&sort=pushed&direction=desc",
   "selection": "Most recently pushed public owned projects; configured exclusions, forks and archives omitted",
   "profile": {
@@ -16,6 +16,280 @@
   },
   "eligible_repo_count": 16,
   "projects": [
+    {
+      "name": "dealership-crosssell-propensity",
+      "full_name": "filan214/dealership-crosssell-propensity",
+      "url": "https://github.com/filan214/dealership-crosssell-propensity",
+      "title": "Dealership Cross-Sell Propensity Model",
+      "description": "",
+      "homepage": "",
+      "language": "Jupyter Notebook",
+      "topics": [],
+      "pushed_at": "2026-11-29T14:09:55Z",
+      "default_branch": "main",
+      "stars": 0,
+      "forks": 0,
+      "commit": {
+        "repo": "filan214/dealership-crosssell-propensity",
+        "sha": "e700c3f61300ad76249afa0c5bbd57ddae0c6785",
+        "message": "tableau public",
+        "created_at": "2026-11-29T14:09:27Z",
+        "url": "https://github.com/filan214/dealership-crosssell-propensity/commit/e700c3f61300ad76249afa0c5bbd57ddae0c6785",
+        "author": "Valentinus Filan",
+        "branch": "main"
+      },
+      "activity_days": [
+        {
+          "date": "2026-11-03",
+          "count": 0
+        },
+        {
+          "date": "2026-11-04",
+          "count": 0
+        },
+        {
+          "date": "2026-11-05",
+          "count": 0
+        },
+        {
+          "date": "2026-11-06",
+          "count": 0
+        },
+        {
+          "date": "2026-11-07",
+          "count": 0
+        },
+        {
+          "date": "2026-11-08",
+          "count": 0
+        },
+        {
+          "date": "2026-11-09",
+          "count": 0
+        },
+        {
+          "date": "2026-11-10",
+          "count": 0
+        },
+        {
+          "date": "2026-11-11",
+          "count": 0
+        },
+        {
+          "date": "2026-11-12",
+          "count": 0
+        },
+        {
+          "date": "2026-11-13",
+          "count": 0
+        },
+        {
+          "date": "2026-11-14",
+          "count": 0
+        },
+        {
+          "date": "2026-11-15",
+          "count": 0
+        },
+        {
+          "date": "2026-11-16",
+          "count": 0
+        },
+        {
+          "date": "2026-11-17",
+          "count": 0
+        },
+        {
+          "date": "2026-11-18",
+          "count": 0
+        },
+        {
+          "date": "2026-11-19",
+          "count": 0
+        },
+        {
+          "date": "2026-11-20",
+          "count": 0
+        },
+        {
+          "date": "2026-11-21",
+          "count": 0
+        },
+        {
+          "date": "2026-11-22",
+          "count": 0
+        },
+        {
+          "date": "2026-11-23",
+          "count": 0
+        },
+        {
+          "date": "2026-11-24",
+          "count": 0
+        },
+        {
+          "date": "2026-11-25",
+          "count": 0
+        },
+        {
+          "date": "2026-11-26",
+          "count": 0
+        },
+        {
+          "date": "2026-11-27",
+          "count": 0
+        },
+        {
+          "date": "2026-11-28",
+          "count": 0
+        },
+        {
+          "date": "2026-11-29",
+          "count": 1
+        },
+        {
+          "date": "2026-11-30",
+          "count": 0
+        }
+      ]
+    },
+    {
+      "name": "netflix-gap-analysis",
+      "full_name": "filan214/netflix-gap-analysis",
+      "url": "https://github.com/filan214/netflix-gap-analysis",
+      "title": "Netflix Catalog vs IMDb Ratings",
+      "description": "",
+      "homepage": "",
+      "language": "Python",
+      "topics": [],
+      "pushed_at": "2026-11-29T08:56:49Z",
+      "default_branch": "main",
+      "stars": 0,
+      "forks": 0,
+      "commit": {
+        "repo": "filan214/netflix-gap-analysis",
+        "sha": "94bde57015a8efbefdece81a31453ec9b132a333",
+        "message": "update tableau chart",
+        "created_at": "2026-11-29T08:56:16Z",
+        "url": "https://github.com/filan214/netflix-gap-analysis/commit/94bde57015a8efbefdece81a31453ec9b132a333",
+        "author": "Valentinus Filan",
+        "branch": "main"
+      },
+      "activity_days": [
+        {
+          "date": "2026-11-03",
+          "count": 0
+        },
+        {
+          "date": "2026-11-04",
+          "count": 0
+        },
+        {
+          "date": "2026-11-05",
+          "count": 0
+        },
+        {
+          "date": "2026-11-06",
+          "count": 0
+        },
+        {
+          "date": "2026-11-07",
+          "count": 0
+        },
+        {
+          "date": "2026-11-08",
+          "count": 0
+        },
+        {
+          "date": "2026-11-09",
+          "count": 0
+        },
+        {
+          "date": "2026-11-10",
+          "count": 0
+        },
+        {
+          "date": "2026-11-11",
+          "count": 0
+        },
+        {
+          "date": "2026-11-12",
+          "count": 0
+        },
+        {
+          "date": "2026-11-13",
+          "count": 0
+        },
+        {
+          "date": "2026-11-14",
+          "count": 0
+        },
+        {
+          "date": "2026-11-15",
+          "count": 0
+        },
+        {
+          "date": "2026-11-16",
+          "count": 0
+        },
+        {
+          "date": "2026-11-17",
+          "count": 1
+        },
+        {
+          "date": "2026-11-18",
+          "count": 1
+        },
+        {
+          "date": "2026-11-19",
+          "count": 0
+        },
+        {
+          "date": "2026-11-20",
+          "count": 0
+        },
+        {
+          "date": "2026-11-21",
+          "count": 0
+        },
+        {
+          "date": "2026-11-22",
+          "count": 0
+        },
+        {
+          "date": "2026-11-23",
+          "count": 3
+        },
+        {
+          "date": "2026-11-24",
+          "count": 0
+        },
+        {
+          "date": "2026-11-25",
+          "count": 0
+        },
+        {
+          "date": "2026-11-26",
+          "count": 0
+        },
+        {
+          "date": "2026-11-27",
+          "count": 0
+        },
+        {
+          "date": "2026-11-28",
+          "count": 0
+        },
+        {
+          "date": "2026-11-29",
+          "count": 1
+        },
+        {
+          "date": "2026-11-30",
+          "count": 0
+        }
+      ]
+    },
     {
       "name": "Software-Engineer--Full-Stack--1-Day-Practical-Test",
       "full_name": "filan214/Software-Engineer--Full-Stack--1-Day-Practical-Test",
@@ -39,10 +313,6 @@
         "branch": "main"
       },
       "activity_days": [
-        {
-          "date": "2026-11-02",
-          "count": 0
-        },
         {
           "date": "2026-11-03",
           "count": 0
@@ -150,6 +420,10 @@
         {
           "date": "2026-11-29",
           "count": 0
+        },
+        {
+          "date": "2026-11-30",
+          "count": 0
         }
       ]
     },
@@ -187,10 +461,6 @@
         "branch": "main"
       },
       "activity_days": [
-        {
-          "date": "2026-11-02",
-          "count": 0
-        },
         {
           "date": "2026-11-03",
           "count": 0
@@ -298,289 +568,15 @@
         {
           "date": "2026-11-29",
           "count": 0
-        }
-      ]
-    },
-    {
-      "name": "procedural-21700-cell-loop",
-      "full_name": "filan214/procedural-21700-cell-loop",
-      "url": "https://github.com/filan214/procedural-21700-cell-loop",
-      "title": "21700 Energy Cell Inspection Loop",
-      "description": "",
-      "homepage": "",
-      "language": "Python",
-      "topics": [],
-      "pushed_at": "2026-11-26T14:47:15Z",
-      "default_branch": "main",
-      "stars": 0,
-      "forks": 0,
-      "commit": {
-        "repo": "filan214/procedural-21700-cell-loop",
-        "sha": "33900ed13d2b7d7a3bbdb4b2e26ed8b7ede12b75",
-        "message": "Add looping preview GIF and direct MP4 video links to README",
-        "created_at": "2026-11-26T14:47:11Z",
-        "url": "https://github.com/filan214/procedural-21700-cell-loop/commit/33900ed13d2b7d7a3bbdb4b2e26ed8b7ede12b75",
-        "author": "Valentinus Filan",
-        "branch": "main"
-      },
-      "activity_days": [
-        {
-          "date": "2026-11-02",
-          "count": 0
         },
         {
-          "date": "2026-11-03",
-          "count": 0
-        },
-        {
-          "date": "2026-11-04",
-          "count": 0
-        },
-        {
-          "date": "2026-11-05",
-          "count": 0
-        },
-        {
-          "date": "2026-11-06",
-          "count": 0
-        },
-        {
-          "date": "2026-11-07",
-          "count": 0
-        },
-        {
-          "date": "2026-11-08",
-          "count": 0
-        },
-        {
-          "date": "2026-11-09",
-          "count": 0
-        },
-        {
-          "date": "2026-11-10",
-          "count": 0
-        },
-        {
-          "date": "2026-11-11",
-          "count": 0
-        },
-        {
-          "date": "2026-11-12",
-          "count": 0
-        },
-        {
-          "date": "2026-11-13",
-          "count": 0
-        },
-        {
-          "date": "2026-11-14",
-          "count": 0
-        },
-        {
-          "date": "2026-11-15",
-          "count": 0
-        },
-        {
-          "date": "2026-11-16",
-          "count": 0
-        },
-        {
-          "date": "2026-11-17",
-          "count": 0
-        },
-        {
-          "date": "2026-11-18",
-          "count": 0
-        },
-        {
-          "date": "2026-11-19",
-          "count": 0
-        },
-        {
-          "date": "2026-11-20",
-          "count": 0
-        },
-        {
-          "date": "2026-11-21",
-          "count": 0
-        },
-        {
-          "date": "2026-11-22",
-          "count": 0
-        },
-        {
-          "date": "2026-11-23",
-          "count": 0
-        },
-        {
-          "date": "2026-11-24",
-          "count": 0
-        },
-        {
-          "date": "2026-11-25",
-          "count": 0
-        },
-        {
-          "date": "2026-11-26",
-          "count": 2
-        },
-        {
-          "date": "2026-11-27",
-          "count": 0
-        },
-        {
-          "date": "2026-11-28",
-          "count": 0
-        },
-        {
-          "date": "2026-11-29",
-          "count": 0
-        }
-      ]
-    },
-    {
-      "name": "oldtrafford",
-      "full_name": "filan214/oldtrafford",
-      "url": "https://github.com/filan214/oldtrafford",
-      "title": "OLD TRAFFORD IN 3D",
-      "description": "",
-      "homepage": "",
-      "language": "Python",
-      "topics": [],
-      "pushed_at": "2026-11-26T14:30:04Z",
-      "default_branch": "main",
-      "stars": 0,
-      "forks": 0,
-      "commit": {
-        "repo": "filan214/oldtrafford",
-        "sha": "356c6cef31d8e990ba3801944817b83690e22e80",
-        "message": "ci: add GitHub Pages workflow and live demo link in README",
-        "created_at": "2026-11-26T14:26:33Z",
-        "url": "https://github.com/filan214/oldtrafford/commit/356c6cef31d8e990ba3801944817b83690e22e80",
-        "author": "Valentinus Filan",
-        "branch": "main"
-      },
-      "activity_days": [
-        {
-          "date": "2026-11-02",
-          "count": 0
-        },
-        {
-          "date": "2026-11-03",
-          "count": 0
-        },
-        {
-          "date": "2026-11-04",
-          "count": 0
-        },
-        {
-          "date": "2026-11-05",
-          "count": 0
-        },
-        {
-          "date": "2026-11-06",
-          "count": 0
-        },
-        {
-          "date": "2026-11-07",
-          "count": 0
-        },
-        {
-          "date": "2026-11-08",
-          "count": 0
-        },
-        {
-          "date": "2026-11-09",
-          "count": 0
-        },
-        {
-          "date": "2026-11-10",
-          "count": 0
-        },
-        {
-          "date": "2026-11-11",
-          "count": 0
-        },
-        {
-          "date": "2026-11-12",
-          "count": 0
-        },
-        {
-          "date": "2026-11-13",
-          "count": 0
-        },
-        {
-          "date": "2026-11-14",
-          "count": 0
-        },
-        {
-          "date": "2026-11-15",
-          "count": 0
-        },
-        {
-          "date": "2026-11-16",
-          "count": 0
-        },
-        {
-          "date": "2026-11-17",
-          "count": 0
-        },
-        {
-          "date": "2026-11-18",
-          "count": 0
-        },
-        {
-          "date": "2026-11-19",
-          "count": 0
-        },
-        {
-          "date": "2026-11-20",
-          "count": 0
-        },
-        {
-          "date": "2026-11-21",
-          "count": 0
-        },
-        {
-          "date": "2026-11-22",
-          "count": 0
-        },
-        {
-          "date": "2026-11-23",
-          "count": 0
-        },
-        {
-          "date": "2026-11-24",
-          "count": 0
-        },
-        {
-          "date": "2026-11-25",
-          "count": 0
-        },
-        {
-          "date": "2026-11-26",
-          "count": 2
-        },
-        {
-          "date": "2026-11-27",
-          "count": 0
-        },
-        {
-          "date": "2026-11-28",
-          "count": 0
-        },
-        {
-          "date": "2026-11-29",
+          "date": "2026-11-30",
           "count": 0
         }
       ]
     }
   ],
   "activity_days": [
-    {
-      "date": "2026-11-02",
-      "count": 0
-    },
     {
       "date": "2026-11-03",
       "count": 0
@@ -675,7 +671,7 @@
     },
     {
       "date": "2026-11-26",
-      "count": 7
+      "count": 0
     },
     {
       "date": "2026-11-27",
@@ -687,10 +683,32 @@
     },
     {
       "date": "2026-11-29",
+      "count": 1
+    },
+    {
+      "date": "2026-11-30",
       "count": 0
     }
   ],
   "repositories": [
+    {
+      "name": "dealership-crosssell-propensity",
+      "url": "https://github.com/filan214/dealership-crosssell-propensity",
+      "description": "",
+      "homepage": "",
+      "language": "Jupyter Notebook",
+      "created_at": "2026-09-30T18:18:41Z",
+      "pushed_at": "2026-11-29T14:09:55Z"
+    },
+    {
+      "name": "netflix-gap-analysis",
+      "url": "https://github.com/filan214/netflix-gap-analysis",
+      "description": "",
+      "homepage": "",
+      "language": "Python",
+      "created_at": "2026-10-07T08:03:52Z",
+      "pushed_at": "2026-11-29T08:56:49Z"
+    },
     {
       "name": "Software-Engineer--Full-Stack--1-Day-Practical-Test",
       "url": "https://github.com/filan214/Software-Engineer--Full-Stack--1-Day-Practical-Test",
@@ -737,15 +755,6 @@
       "pushed_at": "2026-11-23T16:14:06Z"
     },
     {
-      "name": "netflix-gap-analysis",
-      "url": "https://github.com/filan214/netflix-gap-analysis",
-      "description": "",
-      "homepage": "",
-      "language": "Python",
-      "created_at": "2026-10-07T08:03:52Z",
-      "pushed_at": "2026-11-23T16:06:08Z"
-    },
-    {
       "name": "FormWAtch-Football",
       "url": "https://github.com/filan214/FormWAtch-Football",
       "description": "Bayesian anomaly detection for EPL player form, with a Python analysis pipeline and Next.js dashboard.",
@@ -780,15 +789,6 @@
       "language": "Python",
       "created_at": "2026-11-03T09:46:54Z",
       "pushed_at": "2026-11-03T15:45:20Z"
-    },
-    {
-      "name": "dealership-crosssell-propensity",
-      "url": "https://github.com/filan214/dealership-crosssell-propensity",
-      "description": "",
-      "homepage": "",
-      "language": "Jupyter Notebook",
-      "created_at": "2026-09-30T18:18:41Z",
-      "pushed_at": "2026-10-24T07:05:47Z"
     },
     {
       "name": "F1---2026-Car-Details",
