@@ -10,7 +10,7 @@
 
 <h3 align="left">Recent repositories</h3>
 
-<p><a href="https://github.com/filan214/dealership-crosssell-propensity"><img src="./repo-card-1.svg" width="420" alt="dealership-crosssell-propensity"></a> <a href="https://github.com/filan214/netflix-gap-analysis"><img src="./repo-card-2.svg" width="420" alt="netflix-gap-analysis"></a></p>
+<p><a href="https://github.com/filan214/netflix-gap-analysis"><img src="./repo-card-1.svg" width="420" alt="netflix-gap-analysis"></a> <a href="https://github.com/filan214/dealership-crosssell-propensity"><img src="./repo-card-2.svg" width="420" alt="dealership-crosssell-propensity"></a></p>
 
 <p><a href="https://github.com/filan214/Software-Engineer--Full-Stack--1-Day-Practical-Test"><img src="./repo-card-3.svg" width="420" alt="Software-Engineer--Full-Stack--1-Day-Practical-Test"></a> <a href="https://github.com/filan214/f1-2026-procedural-film"><img src="./repo-card-4.svg" width="420" alt="f1-2026-procedural-film: MODE SWITCH — A 12.8s procedural 2026 Formula 1 technical short film built 100% in Python &amp; Blender 5.2 (4.08M procedural polygons, physics solver, Cycles OptiX, 16-bit HUD, synthesized stereo audio)."></a></p>
 
@@ -92,9 +92,9 @@
 
 <table width="860"><tr><th width="27%" align="left">Repository</th><th width="15%" align="left">Code</th><th width="25%" align="left">Commits · 28d</th><th width="19%" align="left">Last push (UTC)</th><th width="14%" align="left">Explore</th></tr>
 
-<tr><td><a href="https://github.com/filan214/dealership-crosssell-propensity">dealership-crosssell-propensity</a></td><td>Jupyter Notebook</td><td><a href="https://github.com/filan214/dealership-crosssell-propensity/commits"><img src="./repo-activity-1.svg" width="180" alt="dealership-crosssell-propensity: daily default-branch commits over 28 days, all authors; line scaled to its own peak"></a></td><td>2026-11-29</td><td><a href="https://github.com/filan214/dealership-crosssell-propensity/commit/e700c3f61300ad76249afa0c5bbd57ddae0c6785">Commit</a></td></tr>
+<tr><td><a href="https://github.com/filan214/netflix-gap-analysis">netflix-gap-analysis</a></td><td>Python</td><td><a href="https://github.com/filan214/netflix-gap-analysis/commits"><img src="./repo-activity-1.svg" width="180" alt="netflix-gap-analysis: daily default-branch commits over 28 days, all authors; line scaled to its own peak"></a></td><td>2026-11-29</td><td><a href="https://github.com/filan214/netflix-gap-analysis/commit/e0fe96d9613fb1dddae743bdd1b91e2cb815bd2d">Commit</a></td></tr>
 
-<tr><td><a href="https://github.com/filan214/netflix-gap-analysis">netflix-gap-analysis</a></td><td>Python</td><td><a href="https://github.com/filan214/netflix-gap-analysis/commits"><img src="./repo-activity-2.svg" width="180" alt="netflix-gap-analysis: daily default-branch commits over 28 days, all authors; line scaled to its own peak"></a></td><td>2026-11-29</td><td><a href="https://github.com/filan214/netflix-gap-analysis/commit/94bde57015a8efbefdece81a31453ec9b132a333">Commit</a></td></tr>
+<tr><td><a href="https://github.com/filan214/dealership-crosssell-propensity">dealership-crosssell-propensity</a></td><td>Jupyter Notebook</td><td><a href="https://github.com/filan214/dealership-crosssell-propensity/commits"><img src="./repo-activity-2.svg" width="180" alt="dealership-crosssell-propensity: daily default-branch commits over 28 days, all authors; line scaled to its own peak"></a></td><td>2026-11-29</td><td><a href="https://github.com/filan214/dealership-crosssell-propensity/commit/e700c3f61300ad76249afa0c5bbd57ddae0c6785">Commit</a></td></tr>
 
 <tr><td><a href="https://github.com/filan214/Software-Engineer--Full-Stack--1-Day-Practical-Test">Software-Engineer--Full-Stack--1-Day-Practical-Test</a></td><td>TypeScript</td><td><a href="https://github.com/filan214/Software-Engineer--Full-Stack--1-Day-Practical-Test/commits"><img src="./repo-activity-3.svg" width="180" alt="Software-Engineer--Full-Stack--1-Day-Practical-Test: daily default-branch commits over 28 days, all authors; line scaled to its own peak"></a></td><td>2026-11-26</td><td><a href="https://github.com/filan214/Software-Engineer--Full-Stack--1-Day-Practical-Test/commit/09965e05a047b8bd056e587d82d25982a19bf0e1">Commit</a></td></tr>
 
@@ -140,7 +140,7 @@
 
 <p>Public push events by filan214 across repositories and branches. GitHub exposes a limited event window and may delay events; fewer than ten results are shown when that is all it supplies. Profile automation and configured exclusions are omitted.</p>
 
-<p>Push feed synced: 30 Nov 2026 · 00:49 WIB · <a href="https://github.com/filan214/filan214/blob/main/data/commit-stream.json">Inspect source snapshot</a></p>
+<p>Push feed synced: 30 Nov 2026 · 07:12 WIB · <a href="https://github.com/filan214/filan214/blob/main/data/commit-stream.json">Inspect source snapshot</a></p>
 
 </details>
 
@@ -168,9 +168,9 @@
 
 <table width="860"><tr><th align="left">Snapshot</th><th align="left">What it measures</th></tr>
 
-<tr><td><a href="https://github.com/filan214/filan214/blob/main/data/builds.json">Projects &amp; activity</a></td><td>Public repository metadata, most recently pushed repositories, and 28-day default-branch commit history, all authors. Synced 30 Nov 2026 · 00:49 WIB.</td></tr>
+<tr><td><a href="https://github.com/filan214/filan214/blob/main/data/builds.json">Projects &amp; activity</a></td><td>Public repository metadata, most recently pushed repositories, and 28-day default-branch commit history, all authors. Synced 30 Nov 2026 · 07:12 WIB.</td></tr>
 
-<tr><td><a href="https://github.com/filan214/filan214/blob/main/data/commit-stream.json">Cross-repo pushes</a></td><td>Available public push events by filan214; one exact head commit per push. Synced 30 Nov 2026 · 00:49 WIB.</td></tr>
+<tr><td><a href="https://github.com/filan214/filan214/blob/main/data/commit-stream.json">Cross-repo pushes</a></td><td>Available public push events by filan214; one exact head commit per push. Synced 30 Nov 2026 · 07:12 WIB.</td></tr>
 
 <tr><td><a href="https://github.com/filan214/filan214/blob/main/data/highlights.json">Project spotlights</a></td><td>File inventories pinned to the displayed source commit, valuation and cross-sell results quoted from each project&#x27;s README at the same commit, 90-day commit history, latest public workflow observation, and a public finance landing-page check.</td></tr>
 
