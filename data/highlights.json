@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "fetched_at": "2026-11-30T00:12:52Z",
+  "fetched_at": "2026-11-30T08:21:08Z",
   "as_of": "2026-11-30",
   "projects": {
     "finance": {
@@ -441,8 +441,8 @@
         "conclusion": "success",
         "head_sha": "f63c303704793d137198c8db2eeda04f91a1c5f8",
         "matches_tip": true,
-        "updated_at": "2026-11-29T16:50:03Z",
-        "url": "https://github.com/filan214/AIFinanceTracker/actions/runs/46286189755"
+        "updated_at": "2026-11-30T07:20:58Z",
+        "url": "https://github.com/filan214/AIFinanceTracker/actions/runs/46373006466"
       }
     },
     "crosssell": {
@@ -1287,7 +1287,7 @@
   },
   "app": {
     "url": "https://ai-finance-tracker-delta-drab.vercel.app/",
-    "checked_at": "2026-11-30T00:12:52Z",
+    "checked_at": "2026-11-30T08:21:08Z",
     "http_status": 200,
     "reachable": true
   }
