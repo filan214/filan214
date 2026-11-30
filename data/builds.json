@@ -1,7 +1,7 @@
 {
   "username": "filan214",
-  "as_of": "2026-11-30",
-  "fetched_at": "2026-11-30T08:21:04Z",
+  "as_of": "2026-12-01",
+  "fetched_at": "2026-11-30T22:32:06Z",
   "source": "https://api.github.com/users/filan214/repos?type=owner&sort=pushed&direction=desc",
   "selection": "Most recently pushed public owned projects; configured exclusions, forks and archives omitted",
   "profile": {
@@ -16,6 +16,143 @@
   },
   "eligible_repo_count": 16,
   "projects": [
+    {
+      "name": "ai_scout_football",
+      "full_name": "filan214/ai_scout_football",
+      "url": "https://github.com/filan214/ai_scout_football",
+      "title": "AI Scout — explainable football recruitment",
+      "description": "",
+      "homepage": "",
+      "language": "Python",
+      "topics": [],
+      "pushed_at": "2026-11-30T17:05:23Z",
+      "default_branch": "main",
+      "stars": 0,
+      "forks": 0,
+      "commit": {
+        "repo": "filan214/ai_scout_football",
+        "sha": "882958cd958b9512fb53874fe6ab45e1931a6279",
+        "message": "Refresh live squads and values (2026-11-30)",
+        "created_at": "2026-11-30T17:05:21Z",
+        "url": "https://github.com/filan214/ai_scout_football/commit/882958cd958b9512fb53874fe6ab45e1931a6279",
+        "author": "github-actions[bot]",
+        "branch": "main"
+      },
+      "activity_days": [
+        {
+          "date": "2026-11-04",
+          "count": 0
+        },
+        {
+          "date": "2026-11-05",
+          "count": 0
+        },
+        {
+          "date": "2026-11-06",
+          "count": 0
+        },
+        {
+          "date": "2026-11-07",
+          "count": 0
+        },
+        {
+          "date": "2026-11-08",
+          "count": 0
+        },
+        {
+          "date": "2026-11-09",
+          "count": 0
+        },
+        {
+          "date": "2026-11-10",
+          "count": 7
+        },
+        {
+          "date": "2026-11-11",
+          "count": 0
+        },
+        {
+          "date": "2026-11-12",
+          "count": 0
+        },
+        {
+          "date": "2026-11-13",
+          "count": 0
+        },
+        {
+          "date": "2026-11-14",
+          "count": 0
+        },
+        {
+          "date": "2026-11-15",
+          "count": 0
+        },
+        {
+          "date": "2026-11-16",
+          "count": 1
+        },
+        {
+          "date": "2026-11-17",
+          "count": 0
+        },
+        {
+          "date": "2026-11-18",
+          "count": 0
+        },
+        {
+          "date": "2026-11-19",
+          "count": 3
+        },
+        {
+          "date": "2026-11-20",
+          "count": 0
+        },
+        {
+          "date": "2026-11-21",
+          "count": 0
+        },
+        {
+          "date": "2026-11-22",
+          "count": 0
+        },
+        {
+          "date": "2026-11-23",
+          "count": 1
+        },
+        {
+          "date": "2026-11-24",
+          "count": 0
+        },
+        {
+          "date": "2026-11-25",
+          "count": 0
+        },
+        {
+          "date": "2026-11-26",
+          "count": 0
+        },
+        {
+          "date": "2026-11-27",
+          "count": 0
+        },
+        {
+          "date": "2026-11-28",
+          "count": 0
+        },
+        {
+          "date": "2026-11-29",
+          "count": 0
+        },
+        {
+          "date": "2026-11-30",
+          "count": 0
+        },
+        {
+          "date": "2026-12-01",
+          "count": 1
+        }
+      ]
+    },
     {
       "name": "netflix-gap-analysis",
       "full_name": "filan214/netflix-gap-analysis",
@@ -39,10 +176,6 @@
         "branch": "main"
       },
       "activity_days": [
-        {
-          "date": "2026-11-03",
-          "count": 0
-        },
         {
           "date": "2026-11-04",
           "count": 0
@@ -149,6 +282,10 @@
         },
         {
           "date": "2026-11-30",
+          "count": 0
+        },
+        {
+          "date": "2026-12-01",
           "count": 0
         }
       ]
@@ -177,10 +314,6 @@
       },
       "activity_days": [
         {
-          "date": "2026-11-03",
-          "count": 0
-        },
-        {
           "date": "2026-11-04",
           "count": 0
         },
@@ -287,6 +420,10 @@
         {
           "date": "2026-11-30",
           "count": 0
+        },
+        {
+          "date": "2026-12-01",
+          "count": 0
         }
       ]
     },
@@ -313,10 +450,6 @@
         "branch": "main"
       },
       "activity_days": [
-        {
-          "date": "2026-11-03",
-          "count": 0
-        },
         {
           "date": "2026-11-04",
           "count": 0
@@ -424,163 +557,15 @@
         {
           "date": "2026-11-30",
           "count": 0
-        }
-      ]
-    },
-    {
-      "name": "f1-2026-procedural-film",
-      "full_name": "filan214/f1-2026-procedural-film",
-      "url": "https://github.com/filan214/f1-2026-procedural-film",
-      "title": "M O D E S W I T C H",
-      "description": "MODE SWITCH — A 12.8s procedural 2026 Formula 1 technical short film built 100% in Python & Blender 5.2 (4.08M procedural polygons, physics solver, Cycles OptiX, 16-bit HUD, synthesized stereo audio).",
-      "homepage": "",
-      "language": "Python",
-      "topics": [
-        "3d-graphics",
-        "audio-synthesis",
-        "blender",
-        "computer-graphics",
-        "cycles",
-        "formula-1",
-        "physics-simulation",
-        "procedural-generation",
-        "python",
-        "technical-art"
-      ],
-      "pushed_at": "2026-11-26T15:04:04Z",
-      "default_branch": "main",
-      "stars": 0,
-      "forks": 0,
-      "commit": {
-        "repo": "filan214/f1-2026-procedural-film",
-        "sha": "33837061d4865443a25ff8f47b9b305eaf6bd2bd",
-        "message": "Expand Video Render Demo to full-width 3-act widescreen showcase",
-        "created_at": "2026-11-26T15:03:56Z",
-        "url": "https://github.com/filan214/f1-2026-procedural-film/commit/33837061d4865443a25ff8f47b9b305eaf6bd2bd",
-        "author": "Valentinus Filan",
-        "branch": "main"
-      },
-      "activity_days": [
-        {
-          "date": "2026-11-03",
-          "count": 0
         },
         {
-          "date": "2026-11-04",
-          "count": 0
-        },
-        {
-          "date": "2026-11-05",
-          "count": 0
-        },
-        {
-          "date": "2026-11-06",
-          "count": 0
-        },
-        {
-          "date": "2026-11-07",
-          "count": 0
-        },
-        {
-          "date": "2026-11-08",
-          "count": 0
-        },
-        {
-          "date": "2026-11-09",
-          "count": 0
-        },
-        {
-          "date": "2026-11-10",
-          "count": 0
-        },
-        {
-          "date": "2026-11-11",
-          "count": 0
-        },
-        {
-          "date": "2026-11-12",
-          "count": 0
-        },
-        {
-          "date": "2026-11-13",
-          "count": 0
-        },
-        {
-          "date": "2026-11-14",
-          "count": 0
-        },
-        {
-          "date": "2026-11-15",
-          "count": 0
-        },
-        {
-          "date": "2026-11-16",
-          "count": 0
-        },
-        {
-          "date": "2026-11-17",
-          "count": 0
-        },
-        {
-          "date": "2026-11-18",
-          "count": 0
-        },
-        {
-          "date": "2026-11-19",
-          "count": 0
-        },
-        {
-          "date": "2026-11-20",
-          "count": 0
-        },
-        {
-          "date": "2026-11-21",
-          "count": 0
-        },
-        {
-          "date": "2026-11-22",
-          "count": 0
-        },
-        {
-          "date": "2026-11-23",
-          "count": 0
-        },
-        {
-          "date": "2026-11-24",
-          "count": 0
-        },
-        {
-          "date": "2026-11-25",
-          "count": 0
-        },
-        {
-          "date": "2026-11-26",
-          "count": 3
-        },
-        {
-          "date": "2026-11-27",
-          "count": 0
-        },
-        {
-          "date": "2026-11-28",
-          "count": 0
-        },
-        {
-          "date": "2026-11-29",
-          "count": 0
-        },
-        {
-          "date": "2026-11-30",
+          "date": "2026-12-01",
           "count": 0
         }
       ]
     }
   ],
   "activity_days": [
-    {
-      "date": "2026-11-03",
-      "count": 0
-    },
     {
       "date": "2026-11-04",
       "count": 0
@@ -607,7 +592,7 @@
     },
     {
       "date": "2026-11-10",
-      "count": 0
+      "count": 7
     },
     {
       "date": "2026-11-11",
@@ -631,19 +616,19 @@
     },
     {
       "date": "2026-11-16",
-      "count": 0
+      "count": 1
     },
     {
       "date": "2026-11-17",
-      "count": 1
+      "count": 0
     },
     {
       "date": "2026-11-18",
-      "count": 1
+      "count": 0
     },
     {
       "date": "2026-11-19",
-      "count": 0
+      "count": 3
     },
     {
       "date": "2026-11-20",
@@ -659,7 +644,7 @@
     },
     {
       "date": "2026-11-23",
-      "count": 3
+      "count": 1
     },
     {
       "date": "2026-11-24",
@@ -683,14 +668,27 @@
     },
     {
       "date": "2026-11-29",
-      "count": 3
+      "count": 0
     },
     {
       "date": "2026-11-30",
       "count": 0
+    },
+    {
+      "date": "2026-12-01",
+      "count": 1
     }
   ],
   "repositories": [
+    {
+      "name": "ai_scout_football",
+      "url": "https://github.com/filan214/ai_scout_football",
+      "description": "",
+      "homepage": "",
+      "language": "Python",
+      "created_at": "2026-11-10T09:28:40Z",
+      "pushed_at": "2026-11-30T17:05:23Z"
+    },
     {
       "name": "netflix-gap-analysis",
       "url": "https://github.com/filan214/netflix-gap-analysis",
@@ -744,15 +742,6 @@
       "language": "Python",
       "created_at": "2026-11-26T14:16:49Z",
       "pushed_at": "2026-11-26T14:30:04Z"
-    },
-    {
-      "name": "ai_scout_football",
-      "url": "https://github.com/filan214/ai_scout_football",
-      "description": "",
-      "homepage": "",
-      "language": "Python",
-      "created_at": "2026-11-10T09:28:40Z",
-      "pushed_at": "2026-11-23T16:14:06Z"
     },
     {
       "name": "FormWAtch-Football",

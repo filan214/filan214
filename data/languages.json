@@ -1,6 +1,6 @@
 {
   "username": "filan214",
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-01",
   "source": "https://api.github.com/users/filan214/repos",
   "repo_count": 16,
   "total_bytes": 3622403,
@@ -72,6 +72,12 @@
     }
   ],
   "repos": {
+    "filan214/ai_scout_football": {
+      "pushed_at": "2026-11-30T17:05:23Z",
+      "languages": {
+        "Python": 356972
+      }
+    },
     "filan214/netflix-gap-analysis": {
       "pushed_at": "2026-11-29T20:16:47Z",
       "languages": {
@@ -117,12 +123,6 @@
         "JavaScript": 33294,
         "CSS": 9479,
         "HTML": 2507
-      }
-    },
-    "filan214/ai_scout_football": {
-      "pushed_at": "2026-11-23T16:14:06Z",
-      "languages": {
-        "Python": 356972
       }
     },
     "filan214/FormWAtch-Football": {
