@@ -2,9 +2,19 @@
   "username": "filan214",
   "source": "https://api.github.com/users/filan214/events/public",
   "as_of": "2026-12-01",
-  "fetched_at": "2026-11-30T22:32:10Z",
+  "fetched_at": "2026-12-01T11:47:56Z",
   "scope": "Up to 10 latest available public PushEvents by this user; one exact head commit per push, all branches; profile and configured exclusions omitted",
   "pushes": [
+    {
+      "repo": "filan214/netflix-gap-analysis",
+      "sha": "e0fe96d9613fb1dddae743bdd1b91e2cb815bd2d",
+      "message": "tableau public",
+      "created_at": "2026-11-29T20:16:48Z",
+      "url": "https://github.com/filan214/netflix-gap-analysis/commit/e0fe96d9613fb1dddae743bdd1b91e2cb815bd2d",
+      "event_id": "28772724015",
+      "branch": "main",
+      "message_available": true
+    },
     {
       "repo": "filan214/Software-Engineer--Full-Stack--1-Day-Practical-Test",
       "sha": "09965e05a047b8bd056e587d82d25982a19bf0e1",
@@ -93,16 +103,6 @@
       "url": "https://github.com/filan214/AIFinanceTracker/commit/f63c303704793d137198c8db2eeda04f91a1c5f8",
       "event_id": "27755180438",
       "branch": "main",
-      "message_available": true
-    },
-    {
-      "repo": "filan214/Jogja-House-Valuation",
-      "sha": "ce9c4df3553f5d40c4706c02b010faa063d37e03",
-      "message": "add readme",
-      "created_at": "2026-11-10T15:24:55Z",
-      "url": "https://github.com/filan214/Jogja-House-Valuation/commit/ce9c4df3553f5d40c4706c02b010faa063d37e03",
-      "event_id": "26823532161",
-      "branch": "master",
       "message_available": true
     }
   ]
