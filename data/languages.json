@@ -1,8 +1,8 @@
 {
   "username": "filan214",
-  "as_of": "2026-12-06",
+  "as_of": "2026-12-07",
   "source": "https://api.github.com/users/filan214/repos",
-  "repo_count": 16,
+  "repo_count": 17,
   "total_bytes": 3651072,
   "languages": [
     {
@@ -72,6 +72,10 @@
     }
   ],
   "repos": {
+    "filan214/Regulation-Reset--Do-New-F1-Rules-Bring-the-Teams-Closer-": {
+      "pushed_at": "2026-12-06T11:15:11Z",
+      "languages": {}
+    },
     "filan214/FormWAtch-Football": {
       "pushed_at": "2026-12-05T11:22:38Z",
       "languages": {
