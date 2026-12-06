@@ -1,10 +1,20 @@
 {
   "username": "filan214",
   "source": "https://api.github.com/users/filan214/events/public",
-  "as_of": "2026-12-05",
-  "fetched_at": "2026-12-05T09:01:45Z",
+  "as_of": "2026-12-06",
+  "fetched_at": "2026-12-06T00:01:45Z",
   "scope": "Up to 10 latest available public PushEvents by this user; one exact head commit per push, all branches; profile and configured exclusions omitted",
   "pushes": [
+    {
+      "repo": "filan214/FormWAtch-Football",
+      "sha": "bd9e3229657291166130cf863aa6bd04aeab9c05",
+      "message": "Rewrite UI stats in plain language and fix mobile layout",
+      "created_at": "2026-12-05T11:22:38Z",
+      "url": "https://github.com/filan214/FormWAtch-Football/commit/bd9e3229657291166130cf863aa6bd04aeab9c05",
+      "event_id": "29240603291",
+      "branch": "master",
+      "message_available": true
+    },
     {
       "repo": "filan214/netflix-gap-analysis",
       "sha": "e0fe96d9613fb1dddae743bdd1b91e2cb815bd2d",
@@ -93,16 +103,6 @@
       "url": "https://github.com/filan214/FormWAtch-Football/commit/e28e7e29e2fb55e60cb48b3fc27ad18caa6ebff8",
       "event_id": "27767002975",
       "branch": "master",
-      "message_available": true
-    },
-    {
-      "repo": "filan214/AIFinanceTracker",
-      "sha": "f63c303704793d137198c8db2eeda04f91a1c5f8",
-      "message": "fix(ai): fall back to Flash-Lite when 3.5 Flash is overloaded",
-      "created_at": "2026-11-19T04:35:42Z",
-      "url": "https://github.com/filan214/AIFinanceTracker/commit/f63c303704793d137198c8db2eeda04f91a1c5f8",
-      "event_id": "27755180438",
-      "branch": "main",
       "message_available": true
     }
   ]

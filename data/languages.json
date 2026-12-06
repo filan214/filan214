@@ -1,54 +1,54 @@
 {
   "username": "filan214",
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "source": "https://api.github.com/users/filan214/repos",
   "repo_count": 16,
-  "total_bytes": 3622403,
+  "total_bytes": 3651072,
   "languages": [
     {
       "name": "Python",
       "bytes": 1605861,
-      "percent": 44.33
+      "percent": 43.98
     },
     {
       "name": "TypeScript",
-      "bytes": 1361182,
-      "percent": 37.58
+      "bytes": 1389851,
+      "percent": 38.07
     },
     {
       "name": "Jupyter Notebook",
       "bytes": 203574,
-      "percent": 5.62
+      "percent": 5.58
     },
     {
       "name": "Blade",
       "bytes": 98039,
-      "percent": 2.71
+      "percent": 2.69
     },
     {
       "name": "PHP",
       "bytes": 88894,
-      "percent": 2.45
+      "percent": 2.43
     },
     {
       "name": "Go",
       "bytes": 74604,
-      "percent": 2.06
+      "percent": 2.04
     },
     {
       "name": "JavaScript",
       "bytes": 67235,
-      "percent": 1.86
+      "percent": 1.84
     },
     {
       "name": "PLpgSQL",
       "bytes": 50341,
-      "percent": 1.39
+      "percent": 1.38
     },
     {
       "name": "CSS",
       "bytes": 39458,
-      "percent": 1.09
+      "percent": 1.08
     },
     {
       "name": "Shell",
@@ -63,7 +63,7 @@
     {
       "name": "PowerShell",
       "bytes": 4559,
-      "percent": 0.13
+      "percent": 0.12
     },
     {
       "name": "HTML",
@@ -72,6 +72,15 @@
     }
   ],
   "repos": {
+    "filan214/FormWAtch-Football": {
+      "pushed_at": "2026-12-05T11:22:38Z",
+      "languages": {
+        "TypeScript": 213844,
+        "Python": 138537,
+        "CSS": 6610,
+        "JavaScript": 559
+      }
+    },
     "filan214/ai_scout_football": {
       "pushed_at": "2026-11-30T17:05:23Z",
       "languages": {
@@ -123,15 +132,6 @@
         "JavaScript": 33294,
         "CSS": 9479,
         "HTML": 2507
-      }
-    },
-    "filan214/FormWAtch-Football": {
-      "pushed_at": "2026-11-19T05:11:39Z",
-      "languages": {
-        "TypeScript": 185175,
-        "Python": 138537,
-        "CSS": 6610,
-        "JavaScript": 559
       }
     },
     "filan214/AIFinanceTracker": {

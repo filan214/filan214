@@ -1,43 +1,8 @@
 {
   "username": "filan214",
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "source": "https://github.com/users/filan214/contributions",
   "days": [
-    {
-      "date": "2025-11-30",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-01",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-02",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-03",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-04",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-05",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-06",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-07",
       "count": 0,
@@ -1855,12 +1820,17 @@
     },
     {
       "date": "2026-12-05",
-      "count": 1,
+      "count": 3,
       "level": 1
+    },
+    {
+      "date": "2026-12-06",
+      "count": 0,
+      "level": 0
     }
   ],
   "stats": {
-    "total": 573,
+    "total": 575,
     "current_streak": 3,
     "longest_streak": 82,
     "best_day": {
@@ -1868,7 +1838,6 @@
       "count": 25
     },
     "monthly_totals": {
-      "2025-11": 0,
       "2025-12": 0,
       "2026-01": 0,
       "2026-02": 5,
@@ -1881,7 +1850,7 @@
       "2026-09": 165,
       "2026-10": 186,
       "2026-11": 155,
-      "2026-12": 4
+      "2026-12": 6
     }
   }
 }
