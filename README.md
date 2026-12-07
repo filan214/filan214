@@ -118,6 +118,8 @@
 
 <tr><td>2026-12-06 11:15:12</td><td><a href="https://github.com/filan214/Regulation-Reset--Do-New-F1-Rules-Bring-the-Teams-Closer-">filan214/Regulation-Reset--Do-New-F1-Rules-Bring-the-Teams-Closer-</a><br>main</td><td><a href="https://github.com/filan214/Regulation-Reset--Do-New-F1-Rules-Bring-the-Teams-Closer-/commit/51aa8b5fcece603ad481b6d4208122d90f53e5b8">51aa8b5</a> Merge branch &#x27;main&#x27; of https://github.com/filan214/Regulation-Reset--Do-New-F1-Rules-Bring-the-Teams-Closer-</td></tr>
 
+<tr><td>2026-12-06 11:12:59</td><td><a href="https://github.com/filan214/Regulation-Reset--Do-New-F1-Rules-Bring-the-Teams-Closer-">filan214/Regulation-Reset--Do-New-F1-Rules-Bring-the-Teams-Closer-</a><br>main</td><td><a href="https://github.com/filan214/Regulation-Reset--Do-New-F1-Rules-Bring-the-Teams-Closer-/commit/e2ebe8cd5c365cb8888c6d637c33d6a770d11c25">e2ebe8c</a> Merge branch &#x27;main&#x27; of https://github.com/filan214/Regulation-Reset--Do-New-F1-Rules-Bring-the-Teams-Closer-</td></tr>
+
 <tr><td>2026-12-06 10:53:11</td><td><a href="https://github.com/filan214/Regulation-Reset--Do-New-F1-Rules-Bring-the-Teams-Closer-">filan214/Regulation-Reset--Do-New-F1-Rules-Bring-the-Teams-Closer-</a><br>main</td><td><a href="https://github.com/filan214/Regulation-Reset--Do-New-F1-Rules-Bring-the-Teams-Closer-/commit/1594a76fd849e3673fea2f8620e2c62e69896975">1594a76</a> tableau public link</td></tr>
 
 <tr><td>2026-12-05 11:22:38</td><td><a href="https://github.com/filan214/FormWAtch-Football">filan214/FormWAtch-Football</a><br>master</td><td><a href="https://github.com/filan214/FormWAtch-Football/commit/bd9e3229657291166130cf863aa6bd04aeab9c05">bd9e322</a> Rewrite UI stats in plain language and fix mobile layout</td></tr>
@@ -134,13 +136,11 @@
 
 <tr><td>2026-11-26 14:30:05</td><td><a href="https://github.com/filan214/oldtrafford">filan214/oldtrafford</a><br>main</td><td><a href="https://github.com/filan214/oldtrafford/commit/356c6cef31d8e990ba3801944817b83690e22e80">356c6ce</a> ci: add GitHub Pages workflow and live demo link in README</td></tr>
 
-<tr><td>2026-11-26 13:33:35</td><td><a href="https://github.com/filan214/Software-Engineer--Full-Stack--1-Day-Practical-Test">filan214/Software-Engineer--Full-Stack--1-Day-Practical-Test</a><br>main</td><td><a href="https://github.com/filan214/Software-Engineer--Full-Stack--1-Day-Practical-Test/commit/549b831d053a263b457bac71b6dcf3a29c8a5eb7">549b831</a> docs: complete README with setup, API curl examples, and design decisions</td></tr>
-
 </table>
 
 <p>Public push events by filan214 across repositories and branches. GitHub exposes a limited event window and may delay events; fewer than ten results are shown when that is all it supplies. Profile automation and configured exclusions are omitted.</p>
 
-<p>Push feed synced: 07 Dec 2026 · 15:07 WIB · <a href="https://github.com/filan214/filan214/blob/main/data/commit-stream.json">Inspect source snapshot</a></p>
+<p>Push feed synced: 08 Dec 2026 · 04:51 WIB · <a href="https://github.com/filan214/filan214/blob/main/data/commit-stream.json">Inspect source snapshot</a></p>
 
 </details>
 
@@ -168,9 +168,9 @@
 
 <table width="860"><tr><th align="left">Snapshot</th><th align="left">What it measures</th></tr>
 
-<tr><td><a href="https://github.com/filan214/filan214/blob/main/data/builds.json">Projects &amp; activity</a></td><td>Public repository metadata, most recently pushed repositories, and 28-day default-branch commit history, all authors. Synced 07 Dec 2026 · 15:07 WIB.</td></tr>
+<tr><td><a href="https://github.com/filan214/filan214/blob/main/data/builds.json">Projects &amp; activity</a></td><td>Public repository metadata, most recently pushed repositories, and 28-day default-branch commit history, all authors. Synced 08 Dec 2026 · 04:51 WIB.</td></tr>
 
-<tr><td><a href="https://github.com/filan214/filan214/blob/main/data/commit-stream.json">Cross-repo pushes</a></td><td>Available public push events by filan214; one exact head commit per push. Synced 07 Dec 2026 · 15:07 WIB.</td></tr>
+<tr><td><a href="https://github.com/filan214/filan214/blob/main/data/commit-stream.json">Cross-repo pushes</a></td><td>Available public push events by filan214; one exact head commit per push. Synced 08 Dec 2026 · 04:51 WIB.</td></tr>
 
 <tr><td><a href="https://github.com/filan214/filan214/blob/main/data/highlights.json">Project spotlights</a></td><td>File inventories pinned to the displayed source commit, valuation and cross-sell results quoted from each project&#x27;s README at the same commit, 90-day commit history, latest public workflow observation, and a public finance landing-page check.</td></tr>
 
