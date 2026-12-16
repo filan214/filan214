@@ -1,7 +1,7 @@
 {
   "username": "filan214",
-  "as_of": "2026-12-15",
-  "fetched_at": "2026-12-15T05:04:28Z",
+  "as_of": "2026-12-16",
+  "fetched_at": "2026-12-16T01:09:47Z",
   "source": "https://api.github.com/users/filan214/repos?type=owner&sort=pushed&direction=desc",
   "selection": "Most recently pushed public owned projects; configured exclusions, forks and archives omitted",
   "profile": {
@@ -9,12 +9,12 @@
     "name": "Ferdian Filan ",
     "bio": "Information Systems graduate,. Building across Data Analytics, Data Science, AI Engineering & Web Development.",
     "location": "Yogyakarta, Indonesia",
-    "public_repos": 19,
+    "public_repos": 18,
     "followers": 2,
     "following": 7,
     "created_at": "2024-02-22T15:45:34Z"
   },
-  "eligible_repo_count": 17,
+  "eligible_repo_count": 16,
   "projects": [
     {
       "name": "Regulation-Reset--Do-New-F1-Rules-Bring-the-Teams-Closer-",
@@ -39,10 +39,6 @@
         "branch": "main"
       },
       "activity_days": [
-        {
-          "date": "2026-11-18",
-          "count": 0
-        },
         {
           "date": "2026-11-19",
           "count": 0
@@ -150,6 +146,10 @@
         {
           "date": "2026-12-15",
           "count": 0
+        },
+        {
+          "date": "2026-12-16",
+          "count": 0
         }
       ]
     },
@@ -181,10 +181,6 @@
       },
       "activity_days": [
         {
-          "date": "2026-11-18",
-          "count": 0
-        },
-        {
           "date": "2026-11-19",
           "count": 3
         },
@@ -290,6 +286,10 @@
         },
         {
           "date": "2026-12-15",
+          "count": 0
+        },
+        {
+          "date": "2026-12-16",
           "count": 0
         }
       ]
@@ -318,10 +318,6 @@
       },
       "activity_days": [
         {
-          "date": "2026-11-18",
-          "count": 0
-        },
-        {
           "date": "2026-11-19",
           "count": 3
         },
@@ -427,6 +423,10 @@
         },
         {
           "date": "2026-12-15",
+          "count": 0
+        },
+        {
+          "date": "2026-12-16",
           "count": 0
         }
       ]
@@ -455,10 +455,6 @@
       },
       "activity_days": [
         {
-          "date": "2026-11-18",
-          "count": 1
-        },
-        {
           "date": "2026-11-19",
           "count": 0
         },
@@ -565,15 +561,15 @@
         {
           "date": "2026-12-15",
           "count": 0
+        },
+        {
+          "date": "2026-12-16",
+          "count": 0
         }
       ]
     }
   ],
   "activity_days": [
-    {
-      "date": "2026-11-18",
-      "count": 0
-    },
     {
       "date": "2026-11-19",
       "count": 0
@@ -680,6 +676,10 @@
     },
     {
       "date": "2026-12-15",
+      "count": 0
+    },
+    {
+      "date": "2026-12-16",
       "count": 0
     }
   ],
@@ -827,15 +827,6 @@
       "language": "TypeScript",
       "created_at": "2026-05-19T16:04:18Z",
       "pushed_at": "2026-05-19T16:16:46Z"
-    },
-    {
-      "name": "Helpdeskfulldone",
-      "url": "https://github.com/filan214/Helpdeskfulldone",
-      "description": "Public IT-service complaint management system with ticket tracking, an admin dashboard, and reporting.",
-      "homepage": "",
-      "language": "TypeScript",
-      "created_at": "2026-02-23T09:06:52Z",
-      "pushed_at": "2026-02-23T09:34:25Z"
     }
   ]
 }

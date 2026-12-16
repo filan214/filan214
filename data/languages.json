@@ -1,74 +1,54 @@
 {
   "username": "filan214",
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "source": "https://api.github.com/users/filan214/repos",
-  "repo_count": 17,
-  "total_bytes": 3651072,
+  "repo_count": 16,
+  "total_bytes": 3249818,
   "languages": [
     {
       "name": "Python",
       "bytes": 1605861,
-      "percent": 43.98
+      "percent": 49.41
     },
     {
       "name": "TypeScript",
-      "bytes": 1389851,
-      "percent": 38.07
+      "bytes": 1204012,
+      "percent": 37.05
     },
     {
       "name": "Jupyter Notebook",
       "bytes": 203574,
-      "percent": 5.58
-    },
-    {
-      "name": "Blade",
-      "bytes": 98039,
-      "percent": 2.69
-    },
-    {
-      "name": "PHP",
-      "bytes": 88894,
-      "percent": 2.43
+      "percent": 6.26
     },
     {
       "name": "Go",
       "bytes": 74604,
-      "percent": 2.04
+      "percent": 2.3
     },
     {
       "name": "JavaScript",
-      "bytes": 67235,
-      "percent": 1.84
+      "bytes": 66218,
+      "percent": 2.04
     },
     {
       "name": "PLpgSQL",
       "bytes": 50341,
-      "percent": 1.38
+      "percent": 1.55
     },
     {
       "name": "CSS",
-      "bytes": 39458,
-      "percent": 1.08
-    },
-    {
-      "name": "Shell",
-      "bytes": 21101,
-      "percent": 0.58
-    },
-    {
-      "name": "Perl",
-      "bytes": 4726,
-      "percent": 0.13
+      "bytes": 37820,
+      "percent": 1.16
     },
     {
       "name": "PowerShell",
       "bytes": 4559,
-      "percent": 0.12
+      "percent": 0.14
     },
     {
       "name": "HTML",
       "bytes": 2829,
-      "percent": 0.08
+      "percent": 0.09
     }
   ],
   "repos": {
@@ -188,18 +168,6 @@
         "TypeScript": 247038,
         "CSS": 1824,
         "JavaScript": 282
-      }
-    },
-    "filan214/Helpdeskfulldone": {
-      "pushed_at": "2026-02-23T09:34:25Z",
-      "languages": {
-        "TypeScript": 185839,
-        "Blade": 98039,
-        "PHP": 88894,
-        "Shell": 21101,
-        "Perl": 4726,
-        "CSS": 1638,
-        "JavaScript": 1017
       }
     }
   }
