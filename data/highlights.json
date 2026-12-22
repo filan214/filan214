@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "fetched_at": "2026-12-21T18:55:49Z",
+  "fetched_at": "2026-12-22T01:23:37Z",
   "as_of": "2026-12-22",
   "projects": {
     "finance": {
@@ -1287,7 +1287,7 @@
   },
   "app": {
     "url": "https://ai-finance-tracker-delta-drab.vercel.app/",
-    "checked_at": "2026-12-21T18:55:49Z",
+    "checked_at": "2026-12-22T01:23:37Z",
     "http_status": 200,
     "reachable": true
   }
