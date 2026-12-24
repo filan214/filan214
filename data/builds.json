@@ -1,7 +1,7 @@
 {
   "username": "filan214",
-  "as_of": "2026-12-24",
-  "fetched_at": "2026-12-24T10:19:47Z",
+  "as_of": "2026-12-25",
+  "fetched_at": "2026-12-24T17:43:30Z",
   "source": "https://api.github.com/users/filan214/repos?type=owner&sort=pushed&direction=desc",
   "selection": "Most recently pushed public owned projects; configured exclusions, forks and archives omitted",
   "profile": {
@@ -39,10 +39,6 @@
         "branch": "main"
       },
       "activity_days": [
-        {
-          "date": "2026-11-27",
-          "count": 0
-        },
         {
           "date": "2026-11-28",
           "count": 0
@@ -150,6 +146,10 @@
         {
           "date": "2026-12-24",
           "count": 0
+        },
+        {
+          "date": "2026-12-25",
+          "count": 0
         }
       ]
     },
@@ -181,10 +181,6 @@
       },
       "activity_days": [
         {
-          "date": "2026-11-27",
-          "count": 0
-        },
-        {
           "date": "2026-11-28",
           "count": 0
         },
@@ -290,6 +286,10 @@
         },
         {
           "date": "2026-12-24",
+          "count": 0
+        },
+        {
+          "date": "2026-12-25",
           "count": 0
         }
       ]
@@ -318,10 +318,6 @@
       },
       "activity_days": [
         {
-          "date": "2026-11-27",
-          "count": 0
-        },
-        {
           "date": "2026-11-28",
           "count": 0
         },
@@ -428,6 +424,10 @@
         {
           "date": "2026-12-24",
           "count": 0
+        },
+        {
+          "date": "2026-12-25",
+          "count": 0
         }
       ]
     },
@@ -454,10 +454,6 @@
         "branch": "main"
       },
       "activity_days": [
-        {
-          "date": "2026-11-27",
-          "count": 0
-        },
         {
           "date": "2026-11-28",
           "count": 0
@@ -565,15 +561,15 @@
         {
           "date": "2026-12-24",
           "count": 0
+        },
+        {
+          "date": "2026-12-25",
+          "count": 0
         }
       ]
     }
   ],
   "activity_days": [
-    {
-      "date": "2026-11-27",
-      "count": 0
-    },
     {
       "date": "2026-11-28",
       "count": 0
@@ -680,6 +676,10 @@
     },
     {
       "date": "2026-12-24",
+      "count": 0
+    },
+    {
+      "date": "2026-12-25",
       "count": 0
     }
   ],
