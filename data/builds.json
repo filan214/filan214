@@ -1,7 +1,7 @@
 {
   "username": "filan214",
   "as_of": "2026-12-25",
-  "fetched_at": "2026-12-25T03:04:34Z",
+  "fetched_at": "2026-12-25T10:29:08Z",
   "source": "https://api.github.com/users/filan214/repos?type=owner&sort=pushed&direction=desc",
   "selection": "Most recently pushed public owned projects; configured exclusions, forks and archives omitted",
   "profile": {
@@ -10,31 +10,31 @@
     "bio": "Information Systems graduate,. Building across Data Analytics, Data Science, AI Engineering & Web Development.",
     "location": "Yogyakarta, Indonesia",
     "public_repos": 18,
-    "followers": 1,
+    "followers": 2,
     "following": 7,
     "created_at": "2024-02-22T15:45:34Z"
   },
   "eligible_repo_count": 16,
   "projects": [
     {
-      "name": "Regulation-Reset--Do-New-F1-Rules-Bring-the-Teams-Closer-",
-      "full_name": "filan214/Regulation-Reset--Do-New-F1-Rules-Bring-the-Teams-Closer-",
-      "url": "https://github.com/filan214/Regulation-Reset--Do-New-F1-Rules-Bring-the-Teams-Closer-",
-      "title": "Regulation Reset: Do New F1 Rules Bring the Teams Closer?",
+      "name": "Who-Actually-Flies-Global-Aviation-Inequality-2013-2024",
+      "full_name": "filan214/Who-Actually-Flies-Global-Aviation-Inequality-2013-2024",
+      "url": "https://github.com/filan214/Who-Actually-Flies-Global-Aviation-Inequality-2013-2024",
+      "title": "Who Actually Flies?",
       "description": "",
       "homepage": "",
       "language": null,
       "topics": [],
-      "pushed_at": "2026-12-06T11:15:11Z",
+      "pushed_at": "2026-12-25T08:43:30Z",
       "default_branch": "main",
       "stars": 0,
       "forks": 0,
       "commit": {
-        "repo": "filan214/Regulation-Reset--Do-New-F1-Rules-Bring-the-Teams-Closer-",
-        "sha": "51aa8b5fcece603ad481b6d4208122d90f53e5b8",
-        "message": "Merge branch 'main' of https://github.com/filan214/Regulation-Reset--Do-New-F1-Rules-Bring-the-Teams-Closer-",
-        "created_at": "2026-12-06T11:14:47Z",
-        "url": "https://github.com/filan214/Regulation-Reset--Do-New-F1-Rules-Bring-the-Teams-Closer-/commit/51aa8b5fcece603ad481b6d4208122d90f53e5b8",
+        "repo": "filan214/Who-Actually-Flies-Global-Aviation-Inequality-2013-2024",
+        "sha": "d1304c7ad3c61ff59656770c8a1b24aec5c8c4e1",
+        "message": "Initial commit",
+        "created_at": "2026-12-25T08:43:27Z",
+        "url": "https://github.com/filan214/Who-Actually-Flies-Global-Aviation-Inequality-2013-2024/commit/d1304c7ad3c61ff59656770c8a1b24aec5c8c4e1",
         "author": "Valentinus Filan",
         "branch": "main"
       },
@@ -73,7 +73,7 @@
         },
         {
           "date": "2026-12-06",
-          "count": 4
+          "count": 0
         },
         {
           "date": "2026-12-07",
@@ -149,7 +149,144 @@
         },
         {
           "date": "2026-12-25",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "Regulation-Reset--Do-New-F1-Rules-Bring-the-Teams-Closer-",
+      "full_name": "filan214/Regulation-Reset--Do-New-F1-Rules-Bring-the-Teams-Closer-",
+      "url": "https://github.com/filan214/Regulation-Reset--Do-New-F1-Rules-Bring-the-Teams-Closer-",
+      "title": "Regulation Reset: Do New F1 Rules Bring the Teams Closer?",
+      "description": "",
+      "homepage": "",
+      "language": null,
+      "topics": [],
+      "pushed_at": "2026-12-25T08:25:35Z",
+      "default_branch": "main",
+      "stars": 0,
+      "forks": 0,
+      "commit": {
+        "repo": "filan214/Regulation-Reset--Do-New-F1-Rules-Bring-the-Teams-Closer-",
+        "sha": "b1ed6d5c6ce4eefb9f4c3aa87cade3662468bedf",
+        "message": "tableau public upload",
+        "created_at": "2026-12-25T08:17:59Z",
+        "url": "https://github.com/filan214/Regulation-Reset--Do-New-F1-Rules-Bring-the-Teams-Closer-/commit/b1ed6d5c6ce4eefb9f4c3aa87cade3662468bedf",
+        "author": "Valentinus Filan",
+        "branch": "main"
+      },
+      "activity_days": [
+        {
+          "date": "2026-11-28",
           "count": 0
+        },
+        {
+          "date": "2026-11-29",
+          "count": 0
+        },
+        {
+          "date": "2026-11-30",
+          "count": 0
+        },
+        {
+          "date": "2026-12-01",
+          "count": 0
+        },
+        {
+          "date": "2026-12-02",
+          "count": 0
+        },
+        {
+          "date": "2026-12-03",
+          "count": 0
+        },
+        {
+          "date": "2026-12-04",
+          "count": 0
+        },
+        {
+          "date": "2026-12-05",
+          "count": 0
+        },
+        {
+          "date": "2026-12-06",
+          "count": 5
+        },
+        {
+          "date": "2026-12-07",
+          "count": 0
+        },
+        {
+          "date": "2026-12-08",
+          "count": 0
+        },
+        {
+          "date": "2026-12-09",
+          "count": 0
+        },
+        {
+          "date": "2026-12-10",
+          "count": 0
+        },
+        {
+          "date": "2026-12-11",
+          "count": 0
+        },
+        {
+          "date": "2026-12-12",
+          "count": 0
+        },
+        {
+          "date": "2026-12-13",
+          "count": 0
+        },
+        {
+          "date": "2026-12-14",
+          "count": 0
+        },
+        {
+          "date": "2026-12-15",
+          "count": 0
+        },
+        {
+          "date": "2026-12-16",
+          "count": 0
+        },
+        {
+          "date": "2026-12-17",
+          "count": 0
+        },
+        {
+          "date": "2026-12-18",
+          "count": 0
+        },
+        {
+          "date": "2026-12-19",
+          "count": 0
+        },
+        {
+          "date": "2026-12-20",
+          "count": 0
+        },
+        {
+          "date": "2026-12-21",
+          "count": 0
+        },
+        {
+          "date": "2026-12-22",
+          "count": 0
+        },
+        {
+          "date": "2026-12-23",
+          "count": 0
+        },
+        {
+          "date": "2026-12-24",
+          "count": 0
+        },
+        {
+          "date": "2026-12-25",
+          "count": 2
         }
       ]
     },
@@ -430,143 +567,6 @@
           "count": 0
         }
       ]
-    },
-    {
-      "name": "netflix-gap-analysis",
-      "full_name": "filan214/netflix-gap-analysis",
-      "url": "https://github.com/filan214/netflix-gap-analysis",
-      "title": "Netflix Catalog vs IMDb Ratings",
-      "description": "",
-      "homepage": "",
-      "language": "Python",
-      "topics": [],
-      "pushed_at": "2026-11-29T20:16:47Z",
-      "default_branch": "main",
-      "stars": 0,
-      "forks": 0,
-      "commit": {
-        "repo": "filan214/netflix-gap-analysis",
-        "sha": "e0fe96d9613fb1dddae743bdd1b91e2cb815bd2d",
-        "message": "tableau public",
-        "created_at": "2026-11-29T16:53:06Z",
-        "url": "https://github.com/filan214/netflix-gap-analysis/commit/e0fe96d9613fb1dddae743bdd1b91e2cb815bd2d",
-        "author": "Valentinus Filan",
-        "branch": "main"
-      },
-      "activity_days": [
-        {
-          "date": "2026-11-28",
-          "count": 0
-        },
-        {
-          "date": "2026-11-29",
-          "count": 3
-        },
-        {
-          "date": "2026-11-30",
-          "count": 0
-        },
-        {
-          "date": "2026-12-01",
-          "count": 0
-        },
-        {
-          "date": "2026-12-02",
-          "count": 0
-        },
-        {
-          "date": "2026-12-03",
-          "count": 0
-        },
-        {
-          "date": "2026-12-04",
-          "count": 0
-        },
-        {
-          "date": "2026-12-05",
-          "count": 0
-        },
-        {
-          "date": "2026-12-06",
-          "count": 0
-        },
-        {
-          "date": "2026-12-07",
-          "count": 0
-        },
-        {
-          "date": "2026-12-08",
-          "count": 0
-        },
-        {
-          "date": "2026-12-09",
-          "count": 0
-        },
-        {
-          "date": "2026-12-10",
-          "count": 0
-        },
-        {
-          "date": "2026-12-11",
-          "count": 0
-        },
-        {
-          "date": "2026-12-12",
-          "count": 0
-        },
-        {
-          "date": "2026-12-13",
-          "count": 0
-        },
-        {
-          "date": "2026-12-14",
-          "count": 0
-        },
-        {
-          "date": "2026-12-15",
-          "count": 0
-        },
-        {
-          "date": "2026-12-16",
-          "count": 0
-        },
-        {
-          "date": "2026-12-17",
-          "count": 0
-        },
-        {
-          "date": "2026-12-18",
-          "count": 0
-        },
-        {
-          "date": "2026-12-19",
-          "count": 0
-        },
-        {
-          "date": "2026-12-20",
-          "count": 0
-        },
-        {
-          "date": "2026-12-21",
-          "count": 0
-        },
-        {
-          "date": "2026-12-22",
-          "count": 0
-        },
-        {
-          "date": "2026-12-23",
-          "count": 0
-        },
-        {
-          "date": "2026-12-24",
-          "count": 0
-        },
-        {
-          "date": "2026-12-25",
-          "count": 0
-        }
-      ]
     }
   ],
   "activity_days": [
@@ -604,7 +604,7 @@
     },
     {
       "date": "2026-12-06",
-      "count": 4
+      "count": 0
     },
     {
       "date": "2026-12-07",
@@ -680,10 +680,19 @@
     },
     {
       "date": "2026-12-25",
-      "count": 0
+      "count": 1
     }
   ],
   "repositories": [
+    {
+      "name": "Who-Actually-Flies-Global-Aviation-Inequality-2013-2024",
+      "url": "https://github.com/filan214/Who-Actually-Flies-Global-Aviation-Inequality-2013-2024",
+      "description": "",
+      "homepage": "",
+      "language": null,
+      "created_at": "2026-12-25T08:42:36Z",
+      "pushed_at": "2026-12-25T08:43:30Z"
+    },
     {
       "name": "Regulation-Reset--Do-New-F1-Rules-Bring-the-Teams-Closer-",
       "url": "https://github.com/filan214/Regulation-Reset--Do-New-F1-Rules-Bring-the-Teams-Closer-",
@@ -691,7 +700,7 @@
       "homepage": "",
       "language": null,
       "created_at": "2026-12-06T10:50:16Z",
-      "pushed_at": "2026-12-06T11:15:11Z"
+      "pushed_at": "2026-12-25T08:25:35Z"
     },
     {
       "name": "FormWAtch-Football",
@@ -728,15 +737,6 @@
       "language": "Jupyter Notebook",
       "created_at": "2026-09-30T18:18:41Z",
       "pushed_at": "2026-11-29T14:09:55Z"
-    },
-    {
-      "name": "Software-Engineer--Full-Stack--1-Day-Practical-Test",
-      "url": "https://github.com/filan214/Software-Engineer--Full-Stack--1-Day-Practical-Test",
-      "description": "",
-      "homepage": "",
-      "language": "TypeScript",
-      "created_at": "2026-11-26T12:20:06Z",
-      "pushed_at": "2026-11-26T15:08:30Z"
     },
     {
       "name": "f1-2026-procedural-film",

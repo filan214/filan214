@@ -2,7 +2,7 @@
   "username": "filan214",
   "source": "https://api.github.com/users/filan214/events/public",
   "as_of": "2026-12-25",
-  "fetched_at": "2026-12-25T03:04:37Z",
+  "fetched_at": "2026-12-25T10:29:10Z",
   "scope": "Up to 10 latest available public PushEvents by this user; one exact head commit per push, all branches; profile and configured exclusions omitted",
   "pushes": [
     {
@@ -56,32 +56,12 @@
       "message_available": true
     },
     {
-      "repo": "filan214/Software-Engineer--Full-Stack--1-Day-Practical-Test",
-      "sha": "09965e05a047b8bd056e587d82d25982a19bf0e1",
-      "message": "fix bonus",
-      "created_at": "2026-11-26T15:08:31Z",
-      "url": "https://github.com/filan214/Software-Engineer--Full-Stack--1-Day-Practical-Test/commit/09965e05a047b8bd056e587d82d25982a19bf0e1",
-      "event_id": "28501203470",
-      "branch": "main",
-      "message_available": true
-    },
-    {
       "repo": "filan214/f1-2026-procedural-film",
       "sha": "33837061d4865443a25ff8f47b9b305eaf6bd2bd",
       "message": "Expand Video Render Demo to full-width 3-act widescreen showcase",
       "created_at": "2026-11-26T15:04:04Z",
       "url": "https://github.com/filan214/f1-2026-procedural-film/commit/33837061d4865443a25ff8f47b9b305eaf6bd2bd",
       "event_id": "28533698049",
-      "branch": "main",
-      "message_available": true
-    },
-    {
-      "repo": "filan214/Software-Engineer--Full-Stack--1-Day-Practical-Test",
-      "sha": "03160a76d6fec6c65aaf23f7f027c396b07c139f",
-      "message": "feat: add Idempotency-Key on orders and daily sales report card",
-      "created_at": "2026-11-26T15:02:36Z",
-      "url": "https://github.com/filan214/Software-Engineer--Full-Stack--1-Day-Practical-Test/commit/03160a76d6fec6c65aaf23f7f027c396b07c139f",
-      "event_id": "28516417318",
       "branch": "main",
       "message_available": true
     },

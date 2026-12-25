@@ -3,57 +3,56 @@
   "as_of": "2026-12-25",
   "source": "https://api.github.com/users/filan214/repos",
   "repo_count": 16,
-  "total_bytes": 3249818,
+  "total_bytes": 3067698,
   "languages": [
     {
       "name": "Python",
       "bytes": 1605861,
-      "percent": 49.41
+      "percent": 52.35
     },
     {
       "name": "TypeScript",
-      "bytes": 1204012,
-      "percent": 37.05
+      "bytes": 1117412,
+      "percent": 36.43
     },
     {
       "name": "Jupyter Notebook",
       "bytes": 203574,
-      "percent": 6.26
-    },
-    {
-      "name": "Go",
-      "bytes": 74604,
-      "percent": 2.3
+      "percent": 6.64
     },
     {
       "name": "JavaScript",
       "bytes": 66218,
-      "percent": 2.04
+      "percent": 2.16
     },
     {
       "name": "PLpgSQL",
-      "bytes": 50341,
-      "percent": 1.55
+      "bytes": 42249,
+      "percent": 1.38
     },
     {
       "name": "CSS",
-      "bytes": 37820,
-      "percent": 1.16
+      "bytes": 25318,
+      "percent": 0.83
     },
     {
       "name": "PowerShell",
       "bytes": 4559,
-      "percent": 0.14
+      "percent": 0.15
     },
     {
       "name": "HTML",
-      "bytes": 2829,
-      "percent": 0.09
+      "bytes": 2507,
+      "percent": 0.08
     }
   ],
   "repos": {
+    "filan214/Who-Actually-Flies-Global-Aviation-Inequality-2013-2024": {
+      "pushed_at": "2026-12-25T08:43:30Z",
+      "languages": {}
+    },
     "filan214/Regulation-Reset--Do-New-F1-Rules-Bring-the-Teams-Closer-": {
-      "pushed_at": "2026-12-06T11:15:11Z",
+      "pushed_at": "2026-12-25T08:25:35Z",
       "languages": {}
     },
     "filan214/FormWAtch-Football": {
@@ -83,16 +82,6 @@
       "pushed_at": "2026-11-29T14:09:55Z",
       "languages": {
         "Jupyter Notebook": 148334
-      }
-    },
-    "filan214/Software-Engineer--Full-Stack--1-Day-Practical-Test": {
-      "pushed_at": "2026-11-26T15:08:30Z",
-      "languages": {
-        "TypeScript": 86600,
-        "Go": 74604,
-        "CSS": 12502,
-        "PLpgSQL": 8092,
-        "HTML": 322
       }
     },
     "filan214/f1-2026-procedural-film": {

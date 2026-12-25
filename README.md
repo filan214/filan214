@@ -10,11 +10,11 @@
 
 <h3 align="left">Recent repositories</h3>
 
-<p><a href="https://github.com/filan214/Regulation-Reset--Do-New-F1-Rules-Bring-the-Teams-Closer-"><img src="./repo-card-1.svg" width="420" alt="Regulation-Reset--Do-New-F1-Rules-Bring-the-Teams-Closer-"></a> <a href="https://github.com/filan214/FormWAtch-Football"><img src="./repo-card-2.svg" width="420" alt="FormWAtch-Football: Bayesian anomaly detection for EPL player form, with a Python analysis pipeline and Next.js dashboard."></a></p>
+<p><a href="https://github.com/filan214/Who-Actually-Flies-Global-Aviation-Inequality-2013-2024"><img src="./repo-card-1.svg" width="420" alt="Who-Actually-Flies-Global-Aviation-Inequality-2013-2024"></a> <a href="https://github.com/filan214/Regulation-Reset--Do-New-F1-Rules-Bring-the-Teams-Closer-"><img src="./repo-card-2.svg" width="420" alt="Regulation-Reset--Do-New-F1-Rules-Bring-the-Teams-Closer-"></a></p>
 
-<p><a href="https://github.com/filan214/ai_scout_football"><img src="./repo-card-3.svg" width="420" alt="ai_scout_football"></a> <a href="https://github.com/filan214/netflix-gap-analysis"><img src="./repo-card-4.svg" width="420" alt="netflix-gap-analysis"></a></p>
+<p><a href="https://github.com/filan214/FormWAtch-Football"><img src="./repo-card-3.svg" width="420" alt="FormWAtch-Football: Bayesian anomaly detection for EPL player form, with a Python analysis pipeline and Next.js dashboard."></a> <a href="https://github.com/filan214/ai_scout_football"><img src="./repo-card-4.svg" width="420" alt="ai_scout_football"></a></p>
 
-<p><a href="https://github.com/filan214/dealership-crosssell-propensity"><img src="./repo-card-5.svg" width="420" alt="dealership-crosssell-propensity"></a> <a href="https://github.com/filan214/Software-Engineer--Full-Stack--1-Day-Practical-Test"><img src="./repo-card-6.svg" width="420" alt="Software-Engineer--Full-Stack--1-Day-Practical-Test"></a></p>
+<p><a href="https://github.com/filan214/netflix-gap-analysis"><img src="./repo-card-5.svg" width="420" alt="netflix-gap-analysis"></a> <a href="https://github.com/filan214/dealership-crosssell-propensity"><img src="./repo-card-6.svg" width="420" alt="dealership-crosssell-propensity"></a></p>
 
 <p align="left"><a href="https://github.com/filan214?tab=repositories">See all repositories</a></p>
 
@@ -92,13 +92,13 @@
 
 <table width="860"><tr><th width="27%" align="left">Repository</th><th width="15%" align="left">Code</th><th width="25%" align="left">Commits · 28d</th><th width="19%" align="left">Last push (UTC)</th><th width="14%" align="left">Explore</th></tr>
 
-<tr><td><a href="https://github.com/filan214/Regulation-Reset--Do-New-F1-Rules-Bring-the-Teams-Closer-">Regulation-Reset--Do-New-F1-Rules-Bring-the-Teams-Closer-</a></td><td>Unreported</td><td><a href="https://github.com/filan214/Regulation-Reset--Do-New-F1-Rules-Bring-the-Teams-Closer-/commits"><img src="./repo-activity-1.svg" width="180" alt="Regulation-Reset--Do-New-F1-Rules-Bring-the-Teams-Closer-: daily default-branch commits over 28 days, all authors; line scaled to its own peak"></a></td><td>2026-12-06</td><td><a href="https://github.com/filan214/Regulation-Reset--Do-New-F1-Rules-Bring-the-Teams-Closer-/commit/51aa8b5fcece603ad481b6d4208122d90f53e5b8">Commit</a></td></tr>
+<tr><td><a href="https://github.com/filan214/Who-Actually-Flies-Global-Aviation-Inequality-2013-2024">Who-Actually-Flies-Global-Aviation-Inequality-2013-2024</a></td><td>Unreported</td><td><a href="https://github.com/filan214/Who-Actually-Flies-Global-Aviation-Inequality-2013-2024/commits"><img src="./repo-activity-1.svg" width="180" alt="Who-Actually-Flies-Global-Aviation-Inequality-2013-2024: daily default-branch commits over 28 days, all authors; line scaled to its own peak"></a></td><td>2026-12-25</td><td><a href="https://github.com/filan214/Who-Actually-Flies-Global-Aviation-Inequality-2013-2024/commit/d1304c7ad3c61ff59656770c8a1b24aec5c8c4e1">Commit</a></td></tr>
 
-<tr><td><a href="https://github.com/filan214/FormWAtch-Football">FormWAtch-Football</a></td><td>TypeScript</td><td><a href="https://github.com/filan214/FormWAtch-Football/commits"><img src="./repo-activity-2.svg" width="180" alt="FormWAtch-Football: daily default-branch commits over 28 days, all authors; line scaled to its own peak"></a></td><td>2026-12-05</td><td><a href="https://github.com/filan214/FormWAtch-Football/commit/bd9e3229657291166130cf863aa6bd04aeab9c05">Commit</a></td></tr>
+<tr><td><a href="https://github.com/filan214/Regulation-Reset--Do-New-F1-Rules-Bring-the-Teams-Closer-">Regulation-Reset--Do-New-F1-Rules-Bring-the-Teams-Closer-</a></td><td>Unreported</td><td><a href="https://github.com/filan214/Regulation-Reset--Do-New-F1-Rules-Bring-the-Teams-Closer-/commits"><img src="./repo-activity-2.svg" width="180" alt="Regulation-Reset--Do-New-F1-Rules-Bring-the-Teams-Closer-: daily default-branch commits over 28 days, all authors; line scaled to its own peak"></a></td><td>2026-12-25</td><td><a href="https://github.com/filan214/Regulation-Reset--Do-New-F1-Rules-Bring-the-Teams-Closer-/commit/b1ed6d5c6ce4eefb9f4c3aa87cade3662468bedf">Commit</a></td></tr>
 
-<tr><td><a href="https://github.com/filan214/ai_scout_football">ai_scout_football</a></td><td>Python</td><td><a href="https://github.com/filan214/ai_scout_football/commits"><img src="./repo-activity-3.svg" width="180" alt="ai_scout_football: daily default-branch commits over 28 days, all authors; line scaled to its own peak"></a></td><td>2026-11-30</td><td><a href="https://github.com/filan214/ai_scout_football/commit/882958cd958b9512fb53874fe6ab45e1931a6279">Commit</a></td></tr>
+<tr><td><a href="https://github.com/filan214/FormWAtch-Football">FormWAtch-Football</a></td><td>TypeScript</td><td><a href="https://github.com/filan214/FormWAtch-Football/commits"><img src="./repo-activity-3.svg" width="180" alt="FormWAtch-Football: daily default-branch commits over 28 days, all authors; line scaled to its own peak"></a></td><td>2026-12-05</td><td><a href="https://github.com/filan214/FormWAtch-Football/commit/bd9e3229657291166130cf863aa6bd04aeab9c05">Commit</a></td></tr>
 
-<tr><td><a href="https://github.com/filan214/netflix-gap-analysis">netflix-gap-analysis</a></td><td>Python</td><td><a href="https://github.com/filan214/netflix-gap-analysis/commits"><img src="./repo-activity-4.svg" width="180" alt="netflix-gap-analysis: daily default-branch commits over 28 days, all authors; line scaled to its own peak"></a></td><td>2026-11-29</td><td><a href="https://github.com/filan214/netflix-gap-analysis/commit/e0fe96d9613fb1dddae743bdd1b91e2cb815bd2d">Commit</a></td></tr>
+<tr><td><a href="https://github.com/filan214/ai_scout_football">ai_scout_football</a></td><td>Python</td><td><a href="https://github.com/filan214/ai_scout_football/commits"><img src="./repo-activity-4.svg" width="180" alt="ai_scout_football: daily default-branch commits over 28 days, all authors; line scaled to its own peak"></a></td><td>2026-11-30</td><td><a href="https://github.com/filan214/ai_scout_football/commit/882958cd958b9512fb53874fe6ab45e1931a6279">Commit</a></td></tr>
 
 </table>
 
@@ -110,7 +110,7 @@
 
 <details>
 
-<summary>Read all 10 pushes &amp; open commits</summary>
+<summary>Read all 8 pushes &amp; open commits</summary>
 
 <br>
 
@@ -126,11 +126,7 @@
 
 <tr><td>2026-11-29 20:16:48</td><td><a href="https://github.com/filan214/netflix-gap-analysis">filan214/netflix-gap-analysis</a><br>main</td><td><a href="https://github.com/filan214/netflix-gap-analysis/commit/e0fe96d9613fb1dddae743bdd1b91e2cb815bd2d">e0fe96d</a> tableau public</td></tr>
 
-<tr><td>2026-11-26 15:08:31</td><td><a href="https://github.com/filan214/Software-Engineer--Full-Stack--1-Day-Practical-Test">filan214/Software-Engineer--Full-Stack--1-Day-Practical-Test</a><br>main</td><td><a href="https://github.com/filan214/Software-Engineer--Full-Stack--1-Day-Practical-Test/commit/09965e05a047b8bd056e587d82d25982a19bf0e1">09965e0</a> fix bonus</td></tr>
-
 <tr><td>2026-11-26 15:04:04</td><td><a href="https://github.com/filan214/f1-2026-procedural-film">filan214/f1-2026-procedural-film</a><br>main</td><td><a href="https://github.com/filan214/f1-2026-procedural-film/commit/33837061d4865443a25ff8f47b9b305eaf6bd2bd">3383706</a> Expand Video Render Demo to full-width 3-act widescreen showcase</td></tr>
-
-<tr><td>2026-11-26 15:02:36</td><td><a href="https://github.com/filan214/Software-Engineer--Full-Stack--1-Day-Practical-Test">filan214/Software-Engineer--Full-Stack--1-Day-Practical-Test</a><br>main</td><td><a href="https://github.com/filan214/Software-Engineer--Full-Stack--1-Day-Practical-Test/commit/03160a76d6fec6c65aaf23f7f027c396b07c139f">03160a7</a> feat: add Idempotency-Key on orders and daily sales report card</td></tr>
 
 <tr><td>2026-11-26 14:47:16</td><td><a href="https://github.com/filan214/procedural-21700-cell-loop">filan214/procedural-21700-cell-loop</a><br>main</td><td><a href="https://github.com/filan214/procedural-21700-cell-loop/commit/33900ed13d2b7d7a3bbdb4b2e26ed8b7ede12b75">33900ed</a> Add looping preview GIF and direct MP4 video links to README</td></tr>
 
@@ -140,7 +136,7 @@
 
 <p>Public push events by filan214 across repositories and branches. GitHub exposes a limited event window and may delay events; fewer than ten results are shown when that is all it supplies. Profile automation and configured exclusions are omitted.</p>
 
-<p>Push feed synced: 25 Dec 2026 · 10:04 WIB · <a href="https://github.com/filan214/filan214/blob/main/data/commit-stream.json">Inspect source snapshot</a></p>
+<p>Push feed synced: 25 Dec 2026 · 17:29 WIB · <a href="https://github.com/filan214/filan214/blob/main/data/commit-stream.json">Inspect source snapshot</a></p>
 
 </details>
 
@@ -168,9 +164,9 @@
 
 <table width="860"><tr><th align="left">Snapshot</th><th align="left">What it measures</th></tr>
 
-<tr><td><a href="https://github.com/filan214/filan214/blob/main/data/builds.json">Projects &amp; activity</a></td><td>Public repository metadata, most recently pushed repositories, and 28-day default-branch commit history, all authors. Synced 25 Dec 2026 · 10:04 WIB.</td></tr>
+<tr><td><a href="https://github.com/filan214/filan214/blob/main/data/builds.json">Projects &amp; activity</a></td><td>Public repository metadata, most recently pushed repositories, and 28-day default-branch commit history, all authors. Synced 25 Dec 2026 · 17:29 WIB.</td></tr>
 
-<tr><td><a href="https://github.com/filan214/filan214/blob/main/data/commit-stream.json">Cross-repo pushes</a></td><td>Available public push events by filan214; one exact head commit per push. Synced 25 Dec 2026 · 10:04 WIB.</td></tr>
+<tr><td><a href="https://github.com/filan214/filan214/blob/main/data/commit-stream.json">Cross-repo pushes</a></td><td>Available public push events by filan214; one exact head commit per push. Synced 25 Dec 2026 · 17:29 WIB.</td></tr>
 
 <tr><td><a href="https://github.com/filan214/filan214/blob/main/data/highlights.json">Project spotlights</a></td><td>File inventories pinned to the displayed source commit, valuation and cross-sell results quoted from each project&#x27;s README at the same commit, 90-day commit history, latest public workflow observation, and a public finance landing-page check.</td></tr>
 
