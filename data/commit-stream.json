@@ -2,7 +2,7 @@
   "username": "filan214",
   "source": "https://api.github.com/users/filan214/events/public",
   "as_of": "2026-12-31",
-  "fetched_at": "2026-12-31T02:40:45Z",
+  "fetched_at": "2026-12-31T10:52:12Z",
   "scope": "Up to 10 latest available public PushEvents by this user; one exact head commit per push, all branches; profile and configured exclusions omitted",
   "pushes": [
     {
@@ -53,16 +53,6 @@
       "url": "https://github.com/filan214/FormWAtch-Football/commit/bd9e3229657291166130cf863aa6bd04aeab9c05",
       "event_id": "29240603291",
       "branch": "master",
-      "message_available": true
-    },
-    {
-      "repo": "filan214/netflix-gap-analysis",
-      "sha": "e0fe96d9613fb1dddae743bdd1b91e2cb815bd2d",
-      "message": "tableau public",
-      "created_at": "2026-11-29T20:16:48Z",
-      "url": "https://github.com/filan214/netflix-gap-analysis/commit/e0fe96d9613fb1dddae743bdd1b91e2cb815bd2d",
-      "event_id": "28772724015",
-      "branch": "main",
       "message_available": true
     }
   ]
